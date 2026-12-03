@@ -1,0 +1,252 @@
+{
+  "settings": {
+    "road_m": 300,
+    "terminal_weight": 0.1,
+    "speed_mps": 12.5,
+    "lane_width_m": 3.2,
+    "min_green": 10,
+    "max_green": 60,
+    "yellow": 3,
+    "all_red": 2,
+    "max_red": 150,
+    "fixed_green": 30,
+    "candidates": [
+      10,
+      30,
+      60
+    ],
+    "interval": 5,
+    "horizon": 120,
+    "weights": {
+      "waiting": 0.4,
+      "queue": 0.3,
+      "deficit": 0.2,
+      "fairness": 0.1
+    },
+    "scales": {
+      "waiting": 30,
+      "queue": 20,
+      "fairness": 120
+    },
+    "rates": {
+      "low": [
+        130,
+        110,
+        150,
+        100
+      ],
+      "moderate": [
+        380,
+        330,
+        410,
+        350
+      ],
+      "heavy": [
+        800,
+        740,
+        810,
+        760
+      ],
+      "morning": [
+        780,
+        440,
+        680,
+        320
+      ],
+      "evening": [
+        360,
+        720,
+        430,
+        820
+      ],
+      "ns": [
+        780,
+        180,
+        720,
+        190
+      ],
+      "ew": [
+        180,
+        760,
+        210,
+        800
+      ],
+      "surge": [
+        330,
+        320,
+        350,
+        310
+      ],
+      "asymmetric": [
+        950,
+        170,
+        250,
+        110
+      ],
+      "varying": [
+        500,
+        400,
+        450,
+        350
+      ]
+    },
+    "mix": {
+      "car": 0.55,
+      "motorcycle": 0.24,
+      "bus": 0.05,
+      "truck": 0.06,
+      "auto": 0.1
+    },
+    "turns": [
+      [
+        0.2,
+        0.65,
+        0.15
+      ],
+      [
+        0.25,
+        0.55,
+        0.2
+      ],
+      [
+        0.15,
+        0.65,
+        0.2
+      ],
+      [
+        0.25,
+        0.6,
+        0.15
+      ]
+    ],
+    "arrival": "poisson",
+    "profiles": {
+      "smoke": {
+        "seeds": [
+          11,
+          22,
+          33,
+          44,
+          55
+        ],
+        "scenarios": [
+          "moderate",
+          "ns",
+          "surge"
+        ],
+        "unseen": [
+          "surge"
+        ],
+        "seconds": 180,
+        "warmup": 20,
+        "every": 1,
+        "limit": 4,
+        "candidates": [
+          10,
+          30,
+          60
+        ],
+        "horizon": 120
+      },
+      "full": {
+        "evaluation_seeds": [
+          801,
+          802,
+          803
+        ],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108
+        ],
+        "scenarios": [
+          "low",
+          "moderate",
+          "heavy",
+          "morning",
+          "evening",
+          "ns",
+          "ew",
+          "surge",
+          "asymmetric",
+          "varying"
+        ],
+        "unseen": [
+          "asymmetric",
+          "varying"
+        ],
+        "seconds": 480,
+        "warmup": 120,
+        "every": 3,
+        "limit": 5
+      }
+    },
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "scenarios": [
+      "moderate",
+      "ns",
+      "surge"
+    ],
+    "unseen": [
+      "surge"
+    ],
+    "seconds": 180,
+    "warmup": 20,
+    "every": 1,
+    "limit": 4,
+    "profile": "smoke"
+  },
+  "packages": {
+    "python": "3.13.18",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "plotly": "6.9.0",
+    "streamlit": "1.68.0"
+  },
+  "sumo": "Eclipse SUMO sumo 1.28.0",
+  "sha256": {
+    "data/processed/smoke/states.csv": "67cb8bf7f4de61ab2808166337fc4418858c623528aedc3840f9dcc35f0b451e",
+    "data/processed/smoke/actions.csv": "e125f8380db40826c912c2349177f2ad9ddbc68fed4b3e30704deb859c870638",
+    "models/smoke/rf.joblib": "c4414c569d080237853bb3b8b64e10bbae509875bd0400bc03cd832869c1abae",
+    "models/smoke/xgb.joblib": "789389650272c1617b065bfdf5716360ac34be8edd39626ae5472fcbbfeed23c",
+    "data/raw/smoke/observations.csv": "3e45adf6ce5c88e43f071bd60f304e24a3ccb29905f0e79561a481ba6c7fdccf",
+    "data/results/smoke/evaluation.csv": "bae9909e776e35c8427159935db5e06f24b8d176c19c24395d1d9cbcfb762d68",
+    "simulation/scenarios/smoke/low-701/traffic.rou.xml": "c7e6b0535d1ce9f66eeb7be12ed9e8b80feb3d54e742e5aa2645cbb77804bf84",
+    "simulation/scenarios/smoke/low-702/traffic.rou.xml": "04b850bf29c412960acf2bc32888787758cc1e0f6d8304215f9d29292c17a042",
+    "simulation/scenarios/smoke/moderate-701/traffic.rou.xml": "db88a8dff8968e1e2773a5c72badf55778fced261eb8b184f8815dc06d8a9b5e",
+    "simulation/scenarios/smoke/moderate-702/traffic.rou.xml": "855483bf18d1981ac8471c11c8ff479ff0dfe60f49768d8a3bf13da41d95d4b0",
+    "simulation/scenarios/smoke/heavy-701/traffic.rou.xml": "44a55cc659c618221d8bac07a545bc87a12434e0f1d60f0a4b2a933ecefa7ed9",
+    "simulation/scenarios/smoke/heavy-702/traffic.rou.xml": "e4498a17fb27e89d0531e00f21b97220eb6c6b678e60aa388a9c1a184fc7fe4c",
+    "simulation/scenarios/smoke/morning-701/traffic.rou.xml": "4e0376afd4f972ce0bc80502fcaa40427f8308c651d4b4fbe994926c1243373a",
+    "simulation/scenarios/smoke/morning-702/traffic.rou.xml": "beac530cadbe4ff023a158e4541bacf94ebde7faeca94efc12fc74e39857fed6",
+    "simulation/scenarios/smoke/evening-701/traffic.rou.xml": "0f4159a911e92276e99831a5e64e0fb41f0272184929b1875dea88fd246a8d4d",
+    "simulation/scenarios/smoke/evening-702/traffic.rou.xml": "502e4f908438dd523a7d992cdf993a01f3ad4ab3d4587fbd35b74dc807a4fff7",
+    "simulation/scenarios/smoke/ns-701/traffic.rou.xml": "823a0d2d0fed9b4af2ea02cd4bd2fe367ed2568f19c1168d657cdef0e668f1ee",
+    "simulation/scenarios/smoke/ns-702/traffic.rou.xml": "0fa118c117ef1c074191482584de9914bb0bc4c2310b1e826cc6492b3e899b50",
+    "simulation/scenarios/smoke/ew-701/traffic.rou.xml": "cbc87765a3af3bb949b2670d790e104164b66af838d47dcd107902e03503fc96",
+    "simulation/scenarios/smoke/ew-702/traffic.rou.xml": "fcfbe7c535905bdb367ff0e43c492705968e5ce58c8b2ac7142b18704a732681",
+    "simulation/scenarios/smoke/surge-701/traffic.rou.xml": "eab25e4e59d97477de64a3f41ebe94c9108f5cb08fa260a6dc2cbe9890487cd5",
+    "simulation/scenarios/smoke/surge-702/traffic.rou.xml": "848f291d30e3e523661c58a14f6b35766dc2fcb6f2bfc7fa07b0cd4e9d9f4acb",
+    "simulation/scenarios/smoke/asymmetric-701/traffic.rou.xml": "95797e06f6bb774c5014a999a033d9394db9cef849698f834bd5f881c2b21d8c",
+    "simulation/scenarios/smoke/asymmetric-702/traffic.rou.xml": "98d48e3bd91777a6677762b70860235bd68c824011531ec7437df8988a22c983",
+    "simulation/scenarios/smoke/varying-701/traffic.rou.xml": "ce3a854ab96fda0c7893bee526aabbd0becc315b147e450ca60dfefcd2878902",
+    "simulation/scenarios/smoke/varying-702/traffic.rou.xml": "b5e5cbb1b1ec79b87ff4636c196d308cfaae00e7e2087912e21d990259c96515"
+  }
+}

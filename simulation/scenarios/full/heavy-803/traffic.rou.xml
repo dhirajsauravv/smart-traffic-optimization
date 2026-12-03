@@ -1,0 +1,1568 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="car" vClass="passenger" sigma="0.4" length="4.4" maxSpeed="14" accel="2.6" decel="4.5" minGap="2.1" tau="1" />
+  <vType id="motorcycle" vClass="motorcycle" sigma="0.4" length="2.1" maxSpeed="15" accel="3.4" decel="5" minGap="1" tau="1" />
+  <vType id="bus" vClass="bus" sigma="0.4" length="11" maxSpeed="11" accel="1.3" decel="4" minGap="2.7" tau="1.3" />
+  <vType id="truck" vClass="truck" sigma="0.4" length="9" maxSpeed="10" accel="1.2" decel="3.8" minGap="2.8" tau="1.4" />
+  <vType id="auto" vClass="passenger" sigma="0.4" length="2.9" maxSpeed="11" accel="2" decel="4.2" minGap="1.4" tau="1.1" />
+  <vehicle id="N0" depart="0" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W1" depart="2" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E2" depart="6" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W3" depart="6" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S4" depart="9" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E5" depart="10" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W6" depart="10" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E7" depart="11" type="truck" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W8" depart="11" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="S9" depart="12" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W10" depart="12" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E11" depart="16" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S12" depart="16" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N13" depart="18" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N14" depart="18" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N15" depart="18" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W16" depart="18" type="auto" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="S17" depart="20" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N18" depart="21" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N19" depart="24" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S20" depart="24" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N21" depart="25" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W22" depart="25" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N23" depart="26" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S24" depart="26" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E25" depart="27" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="S26" depart="28" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S27" depart="28" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S28" depart="28" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E29" depart="29" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W30" depart="29" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E31" depart="30" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E32" depart="31" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W33" depart="31" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N34" depart="32" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S35" depart="33" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E36" depart="37" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E37" depart="41" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N38" depart="41" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E39" depart="43" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N40" depart="44" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N41" depart="46" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S42" depart="46" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N43" depart="47" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N44" depart="49" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E45" depart="50" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N46" depart="54" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W47" depart="54" type="auto" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E48" depart="55" type="auto" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E49" depart="56" type="auto" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S50" depart="57" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W51" depart="57" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W52" depart="57" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W53" depart="58" type="auto" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="S54" depart="60" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N55" depart="61" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W56" depart="62" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W57" depart="68" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W58" depart="70" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="S59" depart="71" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S60" depart="71" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N61" depart="72" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S62" depart="72" type="truck" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N63" depart="73" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E64" depart="74" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S65" depart="76" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="S66" depart="83" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E67" depart="84" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N68" depart="85" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N69" depart="86" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S70" depart="86" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E71" depart="87" type="auto" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N72" depart="87" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W73" depart="87" type="motorcycle" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="S74" depart="88" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W75" depart="89" type="truck" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="N76" depart="90" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E77" depart="91" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N78" depart="92" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N79" depart="92" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W80" depart="92" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S81" depart="93" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S82" depart="94" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W83" depart="95" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N84" depart="96" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S85" depart="96" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E86" depart="100" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S87" depart="101" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E88" depart="110" type="motorcycle" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E89" depart="110" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E90" depart="111" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S91" depart="111" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N92" depart="114" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S93" depart="114" type="bus" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E94" depart="115" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N95" depart="118" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N96" depart="119" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="E97" depart="120" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S98" depart="120" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W99" depart="120" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E100" depart="121" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S101" depart="121" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W102" depart="124" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N103" depart="125" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W104" depart="125" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N105" depart="126" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N106" depart="127" type="bus" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E107" depart="131" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W108" depart="132" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W109" depart="133" type="truck" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N110" depart="134" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E111" depart="137" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="S112" depart="138" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E113" depart="140" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E114" depart="142" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W115" depart="144" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E116" depart="145" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W117" depart="145" type="truck" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W118" depart="148" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S119" depart="149" type="bus" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E120" depart="150" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E121" depart="151" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N122" depart="151" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E123" depart="152" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S124" depart="152" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E125" depart="154" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S126" depart="154" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W127" depart="155" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W128" depart="157" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N129" depart="161" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N130" depart="162" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W131" depart="162" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N132" depart="163" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W133" depart="164" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E134" depart="166" type="auto" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E135" depart="168" type="motorcycle" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N136" depart="168" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W137" depart="169" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E138" depart="171" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S139" depart="171" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N140" depart="173" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S141" depart="173" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S142" depart="174" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S143" depart="175" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W144" depart="175" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="S145" depart="176" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S146" depart="176" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N147" depart="177" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W148" depart="178" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="N149" depart="180" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W150" depart="181" type="motorcycle" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E151" depart="182" type="auto" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E152" depart="182" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E153" depart="182" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E154" depart="182" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N155" depart="183" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N156" depart="183" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W157" depart="186" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E158" depart="187" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N159" depart="187" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="W160" depart="188" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W161" depart="188" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E162" depart="189" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W163" depart="195" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N164" depart="197" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S165" depart="198" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W166" depart="200" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W167" depart="203" type="motorcycle" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W168" depart="209" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E169" depart="212" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N170" depart="212" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W171" depart="212" type="auto" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E172" depart="214" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="S173" depart="214" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="E174" depart="216" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E175" depart="217" type="motorcycle" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N176" depart="217" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="E177" depart="218" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N178" depart="219" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S179" depart="221" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W180" depart="223" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E181" depart="226" type="auto" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S182" depart="226" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N183" depart="227" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E184" depart="230" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="W185" depart="230" type="truck" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W186" depart="231" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="S187" depart="232" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S188" depart="233" type="bus" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S189" depart="233" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W190" depart="233" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S191" depart="235" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E192" depart="237" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="W193" depart="238" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N194" depart="239" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W195" depart="239" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N196" depart="242" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N197" depart="243" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S198" depart="243" type="truck" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E199" depart="244" type="auto" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W200" depart="245" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N201" depart="246" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S202" depart="247" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W203" depart="249" type="truck" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W204" depart="250" type="truck" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N205" depart="255" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S206" depart="256" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N207" depart="258" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S208" depart="258" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E209" depart="260" type="bus" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S210" depart="262" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S211" depart="263" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E212" depart="265" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E213" depart="266" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="W214" depart="266" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S215" depart="267" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E216" depart="268" type="truck" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="W217" depart="268" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S218" depart="269" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="N219" depart="274" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N220" depart="276" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N221" depart="280" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S222" depart="282" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="W223" depart="284" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N224" depart="285" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N225" depart="285" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E226" depart="287" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N227" depart="289" type="bus" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="W228" depart="289" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E229" depart="290" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W230" depart="290" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N231" depart="291" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="W232" depart="292" type="truck" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E233" depart="293" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N234" depart="293" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N235" depart="293" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S236" depart="296" type="auto" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S237" depart="298" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N238" depart="300" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W239" depart="300" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N240" depart="301" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W241" depart="301" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N242" depart="302" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N243" depart="304" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N244" depart="304" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S245" depart="305" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W246" depart="307" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E247" depart="311" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N248" depart="311" type="truck" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="W249" depart="311" type="auto" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S250" depart="312" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W251" depart="312" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S252" depart="314" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W253" depart="314" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S254" depart="316" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N255" depart="318" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S256" depart="318" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="S257" depart="319" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="N258" depart="320" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S259" depart="320" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W260" depart="322" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S261" depart="323" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W262" depart="323" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S263" depart="324" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N264" depart="325" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S265" depart="326" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="N266" depart="330" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S267" depart="331" type="truck" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W268" depart="335" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S269" depart="336" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E270" depart="339" type="bus" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E271" depart="340" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N272" depart="341" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S273" depart="341" type="truck" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W274" depart="342" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W275" depart="343" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W276" depart="345" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S277" depart="348" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W278" depart="349" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E279" depart="350" type="motorcycle" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N280" depart="350" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E281" depart="354" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W282" depart="354" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E283" depart="355" type="auto" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N284" depart="355" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W285" depart="357" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W286" depart="358" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E287" depart="360" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N288" depart="360" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S289" depart="362" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N290" depart="363" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S291" depart="363" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W292" depart="364" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W293" depart="364" type="motorcycle" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="S294" depart="365" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E295" depart="368" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S296" depart="368" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S297" depart="368" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N298" depart="369" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N299" depart="369" type="truck" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S300" depart="369" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E301" depart="371" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N302" depart="371" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N303" depart="372" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S304" depart="373" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W305" depart="374" type="auto" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N306" depart="376" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S307" depart="376" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W308" depart="377" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N309" depart="380" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N310" depart="383" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S311" depart="383" type="truck" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E312" depart="384" type="auto" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E313" depart="384" type="auto" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N314" depart="384" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S315" depart="384" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="W316" depart="386" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E317" depart="388" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E318" depart="388" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S319" depart="388" type="auto" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="W320" depart="391" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E321" depart="397" type="auto" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N322" depart="397" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E323" depart="398" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N324" depart="401" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="W325" depart="402" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E326" depart="404" type="bus" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W327" depart="405" type="truck" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S328" depart="408" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N329" depart="409" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W330" depart="410" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W331" depart="411" type="truck" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W332" depart="412" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S333" depart="413" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E334" depart="414" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="N335" depart="415" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N336" depart="416" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N337" depart="417" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N338" depart="417" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S339" depart="417" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N340" depart="419" type="bus" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S341" depart="419" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N342" depart="420" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E343" depart="422" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W344" depart="423" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E345" depart="424" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N346" depart="424" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N347" depart="425" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W348" depart="425" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W349" depart="425" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E350" depart="426" type="motorcycle" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E351" depart="430" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E352" depart="434" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N353" depart="435" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W354" depart="435" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N355" depart="436" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="W356" depart="437" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N357" depart="439" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N358" depart="439" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S359" depart="440" type="auto" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="E360" depart="442" type="motorcycle" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N361" depart="442" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N362" depart="444" type="bus" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W363" depart="445" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E364" depart="446" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N365" depart="446" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S366" depart="447" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N367" depart="449" type="truck" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W368" depart="449" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W369" depart="449" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E370" depart="451" type="auto" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N371" depart="451" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S372" depart="451" type="truck" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W373" depart="451" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E374" depart="458" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="S375" depart="458" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="N376" depart="459" type="truck" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S377" depart="459" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S378" depart="461" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S379" depart="461" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S380" depart="464" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="E381" depart="466" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W382" depart="466" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E383" depart="467" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N384" depart="467" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N385" depart="467" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E386" depart="468" type="truck" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W387" depart="468" type="bus" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E388" depart="470" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E389" depart="471" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S390" depart="471" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S391" depart="471" type="auto" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="W392" depart="471" type="auto" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W393" depart="471" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E394" depart="472" type="motorcycle" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W395" depart="473" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W396" depart="473" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W397" depart="473" type="auto" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W398" depart="474" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W399" depart="476" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N400" depart="479" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W401" depart="479" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N402" depart="481" type="bus" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S403" depart="483" type="bus" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W404" depart="485" type="auto" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="S405" depart="488" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="E406" depart="489" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E407" depart="489" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N408" depart="490" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W409" depart="490" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S410" depart="491" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="S411" depart="492" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W412" depart="492" type="truck" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S413" depart="495" type="motorcycle" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S414" depart="495" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N415" depart="497" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="W416" depart="497" type="bus" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="N417" depart="498" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S418" depart="498" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E419" depart="499" type="car" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="E420" depart="499" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N421" depart="499" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E422" depart="500" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N423" depart="502" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N424" depart="503" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W425" depart="507" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W426" depart="509" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="E427" depart="510" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S428" depart="510" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="S429" depart="510" type="motorcycle" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="W430" depart="511" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N431" depart="512" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N432" depart="514" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E433" depart="515" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W434" depart="515" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N435" depart="519" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N436" depart="520" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N437" depart="521" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N438" depart="521" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E439" depart="522" type="auto" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="S440" depart="522" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="S441" depart="523" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W442" depart="523" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W443" depart="526" type="motorcycle" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W444" depart="529" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W445" depart="529" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="E446" depart="531" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E447" depart="531" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N448" depart="532" type="truck" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E449" depart="533" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N450" depart="533" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W451" depart="533" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N452" depart="534" type="auto" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N453" depart="534" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N454" depart="536" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N455" depart="537" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N456" depart="538" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="E457" depart="539" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E458" depart="539" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S459" depart="540" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E460" depart="541" type="bus" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="W461" depart="541" type="auto" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E462" depart="543" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E463" depart="544" type="bus" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="N464" depart="544" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="N465" depart="544" type="motorcycle" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="S466" depart="545" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W467" depart="545" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N468" depart="547" type="auto" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E469" depart="549" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N470" depart="549" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W471" depart="550" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N472" depart="551" type="motorcycle" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S473" depart="551" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W474" depart="552" type="auto" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="W475" depart="555" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W476" depart="555" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="W477" depart="556" type="car" departLane="best">
+    <route edges="Win Nout" />
+  </vehicle>
+  <vehicle id="N478" depart="557" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N479" depart="557" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="S480" depart="557" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S481" depart="562" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="S482" depart="563" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="E483" depart="564" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E484" depart="565" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S485" depart="565" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W486" depart="565" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E487" depart="568" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="E488" depart="569" type="motorcycle" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="S489" depart="569" type="car" departLane="best">
+    <route edges="Sin Wout" />
+  </vehicle>
+  <vehicle id="W490" depart="570" type="bus" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W491" depart="572" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="W492" depart="572" type="motorcycle" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E493" depart="573" type="motorcycle" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="W494" depart="576" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N495" depart="577" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W496" depart="577" type="truck" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="N497" depart="578" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E498" depart="579" type="truck" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N499" depart="579" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="N500" depart="580" type="car" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="S501" depart="580" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="E502" depart="582" type="car" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="N503" depart="584" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W504" depart="585" type="truck" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E505" depart="586" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="E506" depart="587" type="car" departLane="best">
+    <route edges="Ein Wout" />
+  </vehicle>
+  <vehicle id="S507" depart="587" type="car" departLane="best">
+    <route edges="Sin Eout" />
+  </vehicle>
+  <vehicle id="N508" depart="588" type="car" departLane="best">
+    <route edges="Nin Sout" />
+  </vehicle>
+  <vehicle id="W509" depart="591" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="E510" depart="592" type="bus" departLane="best">
+    <route edges="Ein Sout" />
+  </vehicle>
+  <vehicle id="W511" depart="592" type="car" departLane="best">
+    <route edges="Win Eout" />
+  </vehicle>
+  <vehicle id="S512" depart="593" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="N513" depart="595" type="car" departLane="best">
+    <route edges="Nin Wout" />
+  </vehicle>
+  <vehicle id="N514" depart="596" type="motorcycle" departLane="best">
+    <route edges="Nin Eout" />
+  </vehicle>
+  <vehicle id="E515" depart="597" type="motorcycle" departLane="best">
+    <route edges="Ein Nout" />
+  </vehicle>
+  <vehicle id="S516" depart="597" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="W517" depart="598" type="car" departLane="best">
+    <route edges="Win Sout" />
+  </vehicle>
+  <vehicle id="S518" depart="599" type="car" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+  <vehicle id="S519" depart="599" type="motorcycle" departLane="best">
+    <route edges="Sin Nout" />
+  </vehicle>
+</routes>

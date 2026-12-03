@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="Nin" from="N" to="J" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Nout" from="J" to="N" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Ein" from="E" to="J" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Eout" from="J" to="E" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Sin" from="S" to="J" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Sout" from="J" to="S" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Win" from="W" to="J" numLanes="2" speed="12.5" width="3.2" />
+  <edge id="Wout" from="J" to="W" numLanes="2" speed="12.5" width="3.2" />
+</edges>

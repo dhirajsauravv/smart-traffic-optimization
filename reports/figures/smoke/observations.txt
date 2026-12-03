@@ -1,0 +1,1 @@
+396 snapshots cover 11 episodes. Mean sampled queues range from 11.66 vehicles (moderate) to 15.50 (surge). 95 approach observations exceed the upper queue IQR fence. The most frequent lowest-cost duration is 10 s across 44 decision states and 132 candidate evaluations. Ties select the shorter duration.

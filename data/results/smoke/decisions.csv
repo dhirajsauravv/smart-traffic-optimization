@@ -1,0 +1,702 @@
+scenario,seed,episode,time,approach,policy,requested,green,costs,override
+low,701,low-701,0,N,fixed,30,30,{},
+low,701,low-701,35,E,fixed,30,30,{},
+low,701,low-701,70,S,fixed,30,30,{},
+low,701,low-701,105,W,fixed,30,30,{},
+low,701,low-701,140,N,fixed,30,30,{},
+low,701,low-701,175,E,fixed,30,30,{},
+low,701,low-701,0,N,rule,10,10,{},
+low,701,low-701,15,E,rule,10,10,{},
+low,701,low-701,30,S,rule,10,10,{},
+low,701,low-701,45,W,rule,13.550092081031307,10,{},feasible rounding
+low,701,low-701,60,N,rule,11.450276243093922,10,{},feasible rounding
+low,701,low-701,75,E,rule,10.966850828729282,10,{},feasible rounding
+low,701,low-701,90,S,rule,10.48342541436464,10,{},feasible rounding
+low,701,low-701,105,W,rule,19.233609576427256,10,{},feasible rounding
+low,701,low-701,120,N,rule,20.150276243093924,30,{},feasible rounding
+low,701,low-701,155,E,rule,19.600184162062614,10,{},feasible rounding
+low,701,low-701,170,S,rule,19.100184162062614,10,{},feasible rounding
+low,701,low-701,0,N,rf,22.5,30,{},feasible rounding
+low,701,low-701,35,E,rf,20.75,30,{},feasible rounding
+low,701,low-701,70,S,rf,16.25,10,{},feasible rounding
+low,701,low-701,85,W,rf,13.5,10,{},feasible rounding
+low,701,low-701,100,N,rf,20.25,30,{},feasible rounding
+low,701,low-701,135,E,rf,13.0,10,{},feasible rounding
+low,701,low-701,150,S,rf,19.0,10,{},feasible rounding
+low,701,low-701,165,W,rf,20.75,30,{},feasible rounding
+low,701,low-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+low,701,low-701,15,E,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.917982280254364}",
+low,701,low-701,30,S,xgb,10,10,"{10: 0.7888489365577698, 30: 0.810947597026825, 60: 0.9348320364952087}",
+low,701,low-701,45,W,xgb,10,10,"{10: 0.7758254408836365, 30: 0.790725588798523, 60: 0.8699523210525513}",
+low,701,low-701,60,N,xgb,10,10,"{10: 0.7833237051963806, 30: 0.8083478808403015, 60: 0.8576454520225525}",
+low,701,low-701,75,E,xgb,10,10,"{10: 0.7868362665176392, 30: 0.8063943982124329, 60: 0.888457179069519}",
+low,701,low-701,90,S,xgb,10,10,"{10: 0.7753453254699707, 30: 0.9325361847877502, 60: 0.9984672665596008}",
+low,701,low-701,105,W,xgb,10,10,"{10: 0.7893966436386108, 30: 0.9034241437911987, 60: 1.0287079811096191}",
+low,701,low-701,120,N,xgb,10,10,"{10: 0.7895160913467407, 30: 0.8985875248908997, 60: 1.021195888519287}",
+low,701,low-701,135,E,xgb,10,10,"{10: 0.8205022811889648, 30: 0.8497040271759033, 60: 0.9436593055725098}",
+low,701,low-701,150,S,xgb,10,10,"{10: 0.7758669853210449, 30: 0.8105347752571106, 60: 0.8644857406616211}",
+low,701,low-701,165,W,xgb,10,10,"{10: 0.7966628670692444, 30: 0.8322172164916992, 60: 0.8861681818962097}",
+low,702,low-702,0,N,fixed,30,30,{},
+low,702,low-702,35,E,fixed,30,30,{},
+low,702,low-702,70,S,fixed,30,30,{},
+low,702,low-702,105,W,fixed,30,30,{},
+low,702,low-702,140,N,fixed,30,30,{},
+low,702,low-702,175,E,fixed,30,30,{},
+low,702,low-702,0,N,rule,10,10,{},
+low,702,low-702,15,E,rule,10,10,{},
+low,702,low-702,30,S,rule,10,10,{},
+low,702,low-702,45,W,rule,10,10,{},
+low,702,low-702,60,N,rule,10.48342541436464,10,{},feasible rounding
+low,702,low-702,75,E,rule,12.716758747697975,10,{},feasible rounding
+low,702,low-702,90,S,rule,16.833609576427257,10,{},feasible rounding
+low,702,low-702,105,W,rule,13.800092081031307,10,{},feasible rounding
+low,702,low-702,120,N,rule,12.216758747697975,10,{},feasible rounding
+low,702,low-702,135,E,rule,15.983701657458564,10,{},feasible rounding
+low,702,low-702,150,S,rule,15.016942909760589,10,{},feasible rounding
+low,702,low-702,165,W,rule,15.183517495395948,10,{},feasible rounding
+low,702,low-702,0,N,rf,22.5,30,{},feasible rounding
+low,702,low-702,35,E,rf,22.5,30,{},feasible rounding
+low,702,low-702,70,S,rf,22.75,30,{},feasible rounding
+low,702,low-702,105,W,rf,16.0,10,{},feasible rounding
+low,702,low-702,120,N,rf,20.5,30,{},feasible rounding
+low,702,low-702,155,E,rf,14.75,10,{},feasible rounding
+low,702,low-702,170,S,rf,24.5,30,{},feasible rounding
+low,702,low-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+low,702,low-702,15,E,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+low,702,low-702,30,S,xgb,10,10,"{10: 0.7888489365577698, 30: 0.810947597026825, 60: 0.8648985624313354}",
+low,702,low-702,45,W,xgb,10,10,"{10: 0.8364214301109314, 30: 0.8386371731758118, 60: 0.899827241897583}",
+low,702,low-702,60,N,xgb,30,30,"{10: 0.8824245929718018, 30: 0.8758673667907715, 60: 0.9781389236450195}",
+low,702,low-702,95,E,xgb,10,10,"{10: 0.8855811953544617, 30: 0.9563863277435303, 60: 1.1865934133529663}",
+low,702,low-702,110,S,xgb,10,10,"{10: 0.8497913479804993, 30: 0.8532601594924927, 60: 0.9641166925430298}",
+low,702,low-702,125,W,xgb,10,10,"{10: 0.8648305535316467, 30: 0.8849624991416931, 60: 0.9744712114334106}",
+low,702,low-702,140,N,xgb,10,10,"{10: 0.8915390968322754, 30: 1.0051871538162231, 60: 1.1424039602279663}",
+low,702,low-702,155,E,xgb,10,10,"{10: 0.8194959759712219, 30: 0.8353642821311951, 60: 0.9517855644226074}",
+low,702,low-702,170,S,xgb,10,10,"{10: 0.7349266409873962, 30: 0.787041187286377, 60: 0.8707891702651978}",
+moderate,701,moderate-701,0,N,fixed,30,30,{},
+moderate,701,moderate-701,35,E,fixed,30,30,{},
+moderate,701,moderate-701,70,S,fixed,30,30,{},
+moderate,701,moderate-701,105,W,fixed,30,30,{},
+moderate,701,moderate-701,140,N,fixed,30,30,{},
+moderate,701,moderate-701,175,E,fixed,30,30,{},
+moderate,701,moderate-701,0,N,rule,10,10,{},
+moderate,701,moderate-701,15,E,rule,10.48342541436464,10,{},feasible rounding
+moderate,701,moderate-701,30,S,rule,17.700552486187846,10,{},feasible rounding
+moderate,701,moderate-701,45,W,rule,14.00036832412523,10,{},feasible rounding
+moderate,701,moderate-701,60,N,rule,23.083793738489874,30,{},feasible rounding
+moderate,701,moderate-701,95,E,rule,26.233885819521177,30,{},feasible rounding
+moderate,701,moderate-701,130,S,rule,55.85202578268876,60,{},feasible rounding
+moderate,701,moderate-701,0,N,rf,22.5,30,{},feasible rounding
+moderate,701,moderate-701,35,E,rf,15.5,10,{},feasible rounding
+moderate,701,moderate-701,50,S,rf,16.5,10,{},feasible rounding
+moderate,701,moderate-701,65,W,rf,14.75,10,{},feasible rounding
+moderate,701,moderate-701,80,N,rf,13.0,10,{},feasible rounding
+moderate,701,moderate-701,95,E,rf,10.0,10,{},
+moderate,701,moderate-701,110,S,rf,18.25,10,{},feasible rounding
+moderate,701,moderate-701,125,W,rf,16.0,10,{},feasible rounding
+moderate,701,moderate-701,140,N,rf,12.0,10,{},feasible rounding
+moderate,701,moderate-701,155,E,rf,10.5,10,{},feasible rounding
+moderate,701,moderate-701,170,S,rf,14.0,10,{},feasible rounding
+moderate,701,moderate-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+moderate,701,moderate-701,15,E,xgb,30,30,"{10: 0.7580693960189819, 30: 0.7471258044242859, 60: 0.833591639995575}",
+moderate,701,moderate-701,50,S,xgb,10,10,"{10: 0.8060681819915771, 30: 0.9352103471755981, 60: 1.0379921197891235}",
+moderate,701,moderate-701,65,W,xgb,10,10,"{10: 0.9175097942352295, 30: 1.0091755390167236, 60: 1.1571136713027954}",
+moderate,701,moderate-701,80,N,xgb,10,10,"{10: 0.8988234400749207, 30: 0.965343177318573, 60: 1.0978949069976807}",
+moderate,701,moderate-701,95,E,xgb,10,10,"{10: 1.00628662109375, 30: 1.0687389373779297, 60: 1.2218215465545654}",
+moderate,701,moderate-701,110,S,xgb,10,10,"{10: 0.8379204869270325, 30: 0.8851251602172852, 60: 1.0154337882995605}",
+moderate,701,moderate-701,125,W,xgb,10,10,"{10: 0.8724538087844849, 30: 1.0487171411514282, 60: 1.149522066116333}",
+moderate,701,moderate-701,140,N,xgb,10,10,"{10: 0.9537714719772339, 30: 1.0320777893066406, 60: 1.135332703590393}",
+moderate,701,moderate-701,155,E,xgb,10,10,"{10: 0.9910385012626648, 30: 1.1275197267532349, 60: 1.161229133605957}",
+moderate,701,moderate-701,170,S,xgb,10,10,"{10: 0.9181491136550903, 30: 1.0776087045669556, 60: 1.194615125656128}",
+moderate,702,moderate-702,0,N,fixed,30,30,{},
+moderate,702,moderate-702,35,E,fixed,30,30,{},
+moderate,702,moderate-702,70,S,fixed,30,30,{},
+moderate,702,moderate-702,105,W,fixed,30,30,{},
+moderate,702,moderate-702,140,N,fixed,30,30,{},
+moderate,702,moderate-702,175,E,fixed,30,30,{},
+moderate,702,moderate-702,0,N,rule,10,10,{},
+moderate,702,moderate-702,15,E,rule,10.48342541436464,10,{},feasible rounding
+moderate,702,moderate-702,30,S,rule,10.966850828729282,10,{},feasible rounding
+moderate,702,moderate-702,45,W,rule,14.333701657458564,10,{},feasible rounding
+moderate,702,moderate-702,60,N,rule,14.350276243093923,10,{},feasible rounding
+moderate,702,moderate-702,75,E,rule,33.70082872928177,30,{},feasible rounding
+moderate,702,moderate-702,110,S,rule,38.93462246777164,30,{},feasible rounding
+moderate,702,moderate-702,145,W,rule,44.968047882136275,30,{},feasible rounding
+moderate,702,moderate-702,0,N,rf,22.5,30,{},feasible rounding
+moderate,702,moderate-702,35,E,rf,14.75,10,{},feasible rounding
+moderate,702,moderate-702,50,S,rf,14.0,10,{},feasible rounding
+moderate,702,moderate-702,65,W,rf,11.0,10,{},feasible rounding
+moderate,702,moderate-702,80,N,rf,10.25,10,{},feasible rounding
+moderate,702,moderate-702,95,E,rf,10.5,10,{},feasible rounding
+moderate,702,moderate-702,110,S,rf,11.5,10,{},feasible rounding
+moderate,702,moderate-702,125,W,rf,10.5,10,{},feasible rounding
+moderate,702,moderate-702,140,N,rf,10.5,10,{},feasible rounding
+moderate,702,moderate-702,155,E,rf,10.5,10,{},feasible rounding
+moderate,702,moderate-702,170,S,rf,11.5,10,{},feasible rounding
+moderate,702,moderate-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+moderate,702,moderate-702,15,E,xgb,30,30,"{10: 0.8316771984100342, 30: 0.8305860161781311, 60: 0.8917760848999023}",
+moderate,702,moderate-702,50,S,xgb,10,10,"{10: 0.9137551784515381, 30: 0.92821204662323, 60: 1.0298823118209839}",
+moderate,702,moderate-702,65,W,xgb,10,10,"{10: 0.940876841545105, 30: 1.055229663848877, 60: 1.1958577632904053}",
+moderate,702,moderate-702,80,N,xgb,10,10,"{10: 0.9971097111701965, 30: 1.0640718936920166, 60: 1.1791739463806152}",
+moderate,702,moderate-702,95,E,xgb,10,10,"{10: 0.9383299350738525, 30: 1.0436867475509644, 60: 1.1477413177490234}",
+moderate,702,moderate-702,110,S,xgb,10,10,"{10: 0.9446006417274475, 30: 1.0318763256072998, 60: 1.1694217920303345}",
+moderate,702,moderate-702,125,W,xgb,10,10,"{10: 1.0746654272079468, 30: 1.1486397981643677, 60: 1.2936705350875854}",
+moderate,702,moderate-702,140,N,xgb,10,10,"{10: 1.051640510559082, 30: 1.1009607315063477, 60: 1.2034507989883423}",
+moderate,702,moderate-702,155,E,xgb,10,10,"{10: 1.0181046724319458, 30: 1.060710072517395, 60: 1.211343765258789}",
+moderate,702,moderate-702,170,S,xgb,10,10,"{10: 0.9864646792411804, 30: 1.078205943107605, 60: 1.1898581981658936}",
+heavy,701,heavy-701,0,N,fixed,30,30,{},
+heavy,701,heavy-701,35,E,fixed,30,30,{},
+heavy,701,heavy-701,70,S,fixed,30,30,{},
+heavy,701,heavy-701,105,W,fixed,30,30,{},
+heavy,701,heavy-701,140,N,fixed,30,30,{},
+heavy,701,heavy-701,175,E,fixed,30,30,{},
+heavy,701,heavy-701,0,N,rule,10,10,{},
+heavy,701,heavy-701,15,E,rule,10.966850828729282,10,{},feasible rounding
+heavy,701,heavy-701,30,S,rule,16.75082872928177,10,{},feasible rounding
+heavy,701,heavy-701,45,W,rule,23.86749539594844,30,{},feasible rounding
+heavy,701,heavy-701,80,N,rule,45.568324125230205,60,{},feasible rounding
+heavy,701,heavy-701,145,E,rule,60,30,{},feasible rounding
+heavy,701,heavy-701,0,N,rf,22.5,30,{},feasible rounding
+heavy,701,heavy-701,35,E,rf,10.0,10,{},
+heavy,701,heavy-701,50,S,rf,13.0,10,{},feasible rounding
+heavy,701,heavy-701,65,W,rf,12.5,10,{},feasible rounding
+heavy,701,heavy-701,80,N,rf,12.25,10,{},feasible rounding
+heavy,701,heavy-701,95,E,rf,11.0,10,{},feasible rounding
+heavy,701,heavy-701,110,S,rf,12.75,10,{},feasible rounding
+heavy,701,heavy-701,125,W,rf,13.0,10,{},feasible rounding
+heavy,701,heavy-701,140,N,rf,13.0,10,{},feasible rounding
+heavy,701,heavy-701,155,E,rf,12.25,10,{},feasible rounding
+heavy,701,heavy-701,170,S,rf,12.75,10,{},feasible rounding
+heavy,701,heavy-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+heavy,701,heavy-701,15,E,xgb,30,30,"{10: 0.7517346739768982, 30: 0.7407910823822021, 60: 0.8272569179534912}",
+heavy,701,heavy-701,50,S,xgb,10,10,"{10: 1.0226459503173828, 30: 1.11173677444458, 60: 1.2204645872116089}",
+heavy,701,heavy-701,65,W,xgb,10,10,"{10: 1.059226632118225, 30: 1.1134275197982788, 60: 1.267102837562561}",
+heavy,701,heavy-701,80,N,xgb,10,10,"{10: 1.0833823680877686, 30: 1.0833992958068848, 60: 1.1890465021133423}",
+heavy,701,heavy-701,95,E,xgb,10,10,"{10: 1.0833823680877686, 30: 1.1322882175445557, 60: 1.225663661956787}",
+heavy,701,heavy-701,110,S,xgb,10,10,"{10: 1.0966126918792725, 30: 1.1256262063980103, 60: 1.2022768259048462}",
+heavy,701,heavy-701,125,W,xgb,10,10,"{10: 1.1407169103622437, 30: 1.202602744102478, 60: 1.3021866083145142}",
+heavy,701,heavy-701,140,N,xgb,10,10,"{10: 1.1004494428634644, 30: 1.1628037691116333, 60: 1.263291597366333}",
+heavy,701,heavy-701,155,E,xgb,10,10,"{10: 1.0843507051467896, 30: 1.1788326501846313, 60: 1.279320478439331}",
+heavy,701,heavy-701,170,S,xgb,10,10,"{10: 1.110260248184204, 30: 1.1696656942367554, 60: 1.270153522491455}",
+heavy,702,heavy-702,0,N,fixed,30,30,{},
+heavy,702,heavy-702,35,E,fixed,30,30,{},
+heavy,702,heavy-702,70,S,fixed,30,30,{},
+heavy,702,heavy-702,105,W,fixed,30,30,{},
+heavy,702,heavy-702,140,N,fixed,30,30,{},
+heavy,702,heavy-702,175,E,fixed,30,30,{},
+heavy,702,heavy-702,0,N,rule,10,10,{},
+heavy,702,heavy-702,15,E,rule,14.333701657458564,10,{},feasible rounding
+heavy,702,heavy-702,30,S,rule,20.35082872928177,30,{},feasible rounding
+heavy,702,heavy-702,65,W,rule,36.351289134438304,30,{},feasible rounding
+heavy,702,heavy-702,100,N,rule,35.884622467771635,30,{},feasible rounding
+heavy,702,heavy-702,135,E,rule,60,60,{},
+heavy,702,heavy-702,0,N,rf,22.5,30,{},feasible rounding
+heavy,702,heavy-702,35,E,rf,12.0,10,{},feasible rounding
+heavy,702,heavy-702,50,S,rf,13.25,10,{},feasible rounding
+heavy,702,heavy-702,65,W,rf,11.0,10,{},feasible rounding
+heavy,702,heavy-702,80,N,rf,11.0,10,{},feasible rounding
+heavy,702,heavy-702,95,E,rf,10.75,10,{},feasible rounding
+heavy,702,heavy-702,110,S,rf,12.0,10,{},feasible rounding
+heavy,702,heavy-702,125,W,rf,12.25,10,{},feasible rounding
+heavy,702,heavy-702,140,N,rf,12.75,10,{},feasible rounding
+heavy,702,heavy-702,155,E,rf,12.0,10,{},feasible rounding
+heavy,702,heavy-702,170,S,rf,12.75,10,{},feasible rounding
+heavy,702,heavy-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+heavy,702,heavy-702,15,E,xgb,10,10,"{10: 0.8553557395935059, 30: 0.8701425194740295, 60: 0.9656990170478821}",
+heavy,702,heavy-702,30,S,xgb,10,10,"{10: 0.9334428906440735, 30: 0.9508938789367676, 60: 1.0610682964324951}",
+heavy,702,heavy-702,45,W,xgb,10,10,"{10: 0.9713156819343567, 30: 1.070652961730957, 60: 1.1907973289489746}",
+heavy,702,heavy-702,60,N,xgb,10,10,"{10: 1.0188814401626587, 30: 1.1198445558547974, 60: 1.2150061130523682}",
+heavy,702,heavy-702,75,E,xgb,10,10,"{10: 1.076992392539978, 30: 1.1166146993637085, 60: 1.210771918296814}",
+heavy,702,heavy-702,90,S,xgb,10,10,"{10: 1.059073567390442, 30: 1.1208888292312622, 60: 1.2125439643859863}",
+heavy,702,heavy-702,105,W,xgb,10,10,"{10: 1.1107535362243652, 30: 1.147126317024231, 60: 1.2558190822601318}",
+heavy,702,heavy-702,120,N,xgb,10,10,"{10: 1.0837996006011963, 30: 1.1396690607070923, 60: 1.2163196802139282}",
+heavy,702,heavy-702,135,E,xgb,10,10,"{10: 1.0708236694335938, 30: 1.162503719329834, 60: 1.2131049633026123}",
+heavy,702,heavy-702,150,S,xgb,10,10,"{10: 1.1015082597732544, 30: 1.176671028137207, 60: 1.2683948278427124}",
+heavy,702,heavy-702,165,W,xgb,10,10,"{10: 1.112444281578064, 30: 1.1871740818023682, 60: 1.249971628189087}",
+morning,701,morning-701,0,N,fixed,30,30,{},
+morning,701,morning-701,35,E,fixed,30,30,{},
+morning,701,morning-701,70,S,fixed,30,30,{},
+morning,701,morning-701,105,W,fixed,30,30,{},
+morning,701,morning-701,140,N,fixed,30,30,{},
+morning,701,morning-701,175,E,fixed,30,30,{},
+morning,701,morning-701,0,N,rule,10,10,{},
+morning,701,morning-701,15,E,rule,10.966850828729282,10,{},feasible rounding
+morning,701,morning-701,30,S,rule,14.817127071823204,10,{},feasible rounding
+morning,701,morning-701,45,W,rule,22.06731123388582,30,{},feasible rounding
+morning,701,morning-701,80,N,rule,36.134438305709025,30,{},feasible rounding
+morning,701,morning-701,115,E,rule,42.801473296500916,30,{},feasible rounding
+morning,701,morning-701,150,S,rule,60,60,{},
+morning,701,morning-701,0,N,rf,22.5,30,{},feasible rounding
+morning,701,morning-701,35,E,rf,15.75,10,{},feasible rounding
+morning,701,morning-701,50,S,rf,13.25,10,{},feasible rounding
+morning,701,morning-701,65,W,rf,10.5,10,{},feasible rounding
+morning,701,morning-701,80,N,rf,12.5,10,{},feasible rounding
+morning,701,morning-701,95,E,rf,10.75,10,{},feasible rounding
+morning,701,morning-701,110,S,rf,12.5,10,{},feasible rounding
+morning,701,morning-701,125,W,rf,11.5,10,{},feasible rounding
+morning,701,morning-701,140,N,rf,12.5,10,{},feasible rounding
+morning,701,morning-701,155,E,rf,12.0,10,{},feasible rounding
+morning,701,morning-701,170,S,rf,13.75,10,{},feasible rounding
+morning,701,morning-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+morning,701,morning-701,15,E,xgb,10,10,"{10: 0.7671370506286621, 30: 0.787389874458313, 60: 0.8413408398628235}",
+morning,701,morning-701,30,S,xgb,10,10,"{10: 0.753119707107544, 30: 0.7653659582138062, 60: 0.8485059142112732}",
+morning,701,morning-701,45,W,xgb,10,10,"{10: 0.9422585964202881, 30: 0.9726505875587463, 60: 1.140412449836731}",
+morning,701,morning-701,60,N,xgb,10,10,"{10: 0.9728249907493591, 30: 1.0778264999389648, 60: 1.2128361463546753}",
+morning,701,morning-701,75,E,xgb,10,10,"{10: 0.9800953269004822, 30: 1.0703113079071045, 60: 1.216973900794983}",
+morning,701,morning-701,90,S,xgb,10,10,"{10: 1.0127569437026978, 30: 1.0842593908309937, 60: 1.2466007471084595}",
+morning,701,morning-701,105,W,xgb,10,10,"{10: 1.1000776290893555, 30: 1.1887959241867065, 60: 1.2608705759048462}",
+morning,701,morning-701,120,N,xgb,30,30,"{10: 1.0866618156433105, 30: 1.0847139358520508, 60: 1.1875592470169067}",
+morning,701,morning-701,155,E,xgb,10,10,"{10: 1.1186336278915405, 30: 1.1757770776748657, 60: 1.2691525220870972}",
+morning,701,morning-701,170,S,xgb,10,10,"{10: 1.1174489259719849, 30: 1.1712565422058105, 60: 1.2680985927581787}",
+morning,702,morning-702,0,N,fixed,30,30,{},
+morning,702,morning-702,35,E,fixed,30,30,{},
+morning,702,morning-702,70,S,fixed,30,30,{},
+morning,702,morning-702,105,W,fixed,30,30,{},
+morning,702,morning-702,140,N,fixed,30,30,{},
+morning,702,morning-702,175,E,fixed,30,30,{},
+morning,702,morning-702,0,N,rule,10,10,{},
+morning,702,morning-702,15,E,rule,13.366850828729282,10,{},feasible rounding
+morning,702,morning-702,30,S,rule,17.700552486187846,10,{},feasible rounding
+morning,702,morning-702,45,W,rule,12.417127071823204,10,{},feasible rounding
+morning,702,morning-702,60,N,rule,17.067034990791896,10,{},feasible rounding
+morning,702,morning-702,75,E,rule,30.4841620626151,30,{},feasible rounding
+morning,702,morning-702,110,S,rule,60,60,{},
+morning,702,morning-702,175,W,rule,45.41786372007366,30,{},feasible rounding
+morning,702,morning-702,0,N,rf,22.5,30,{},feasible rounding
+morning,702,morning-702,35,E,rf,12.5,10,{},feasible rounding
+morning,702,morning-702,50,S,rf,11.75,10,{},feasible rounding
+morning,702,morning-702,65,W,rf,10.5,10,{},feasible rounding
+morning,702,morning-702,80,N,rf,11.25,10,{},feasible rounding
+morning,702,morning-702,95,E,rf,10.25,10,{},feasible rounding
+morning,702,morning-702,110,S,rf,12.0,10,{},feasible rounding
+morning,702,morning-702,125,W,rf,12.5,10,{},feasible rounding
+morning,702,morning-702,140,N,rf,13.5,10,{},feasible rounding
+morning,702,morning-702,155,E,rf,12.0,10,{},feasible rounding
+morning,702,morning-702,170,S,rf,15.75,10,{},feasible rounding
+morning,702,morning-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+morning,702,morning-702,15,E,xgb,30,30,"{10: 0.831221342086792, 30: 0.8246641159057617, 60: 0.8830523490905762}",
+morning,702,morning-702,50,S,xgb,10,10,"{10: 0.8479499220848083, 30: 0.9102091193199158, 60: 1.0879894495010376}",
+morning,702,morning-702,65,W,xgb,10,10,"{10: 0.9555774331092834, 30: 1.0530619621276855, 60: 1.1780589818954468}",
+morning,702,morning-702,80,N,xgb,10,10,"{10: 1.0256489515304565, 30: 1.0909202098846436, 60: 1.231977939605713}",
+morning,702,morning-702,95,E,xgb,10,10,"{10: 1.0256489515304565, 30: 1.0891813039779663, 60: 1.2380694150924683}",
+morning,702,morning-702,110,S,xgb,10,10,"{10: 1.0127172470092773, 30: 1.0896857976913452, 60: 1.2903094291687012}",
+morning,702,morning-702,125,W,xgb,10,10,"{10: 1.0600731372833252, 30: 1.1347631216049194, 60: 1.3332667350769043}",
+morning,702,morning-702,140,N,xgb,10,10,"{10: 1.0462441444396973, 30: 1.0521948337554932, 60: 1.2456320524215698}",
+morning,702,morning-702,155,E,xgb,10,10,"{10: 1.0345226526260376, 30: 1.0777920484542847, 60: 1.1611809730529785}",
+morning,702,morning-702,170,S,xgb,10,10,"{10: 1.0687685012817383, 30: 1.0897715091705322, 60: 1.2200320959091187}",
+evening,701,evening-701,0,N,fixed,30,30,{},
+evening,701,evening-701,35,E,fixed,30,30,{},
+evening,701,evening-701,70,S,fixed,30,30,{},
+evening,701,evening-701,105,W,fixed,30,30,{},
+evening,701,evening-701,140,N,fixed,30,30,{},
+evening,701,evening-701,175,E,fixed,30,30,{},
+evening,701,evening-701,0,N,rule,10,10,{},
+evening,701,evening-701,15,E,rule,10.48342541436464,10,{},feasible rounding
+evening,701,evening-701,30,S,rule,11.933701657458563,10,{},feasible rounding
+evening,701,evening-701,45,W,rule,21.23397790055249,30,{},feasible rounding
+evening,701,evening-701,80,N,rule,23.984069981583794,30,{},feasible rounding
+evening,701,evening-701,115,E,rule,44.15128913443831,30,{},feasible rounding
+evening,701,evening-701,150,S,rule,46.218047882136275,60,{},feasible rounding
+evening,701,evening-701,0,N,rf,22.5,30,{},feasible rounding
+evening,701,evening-701,35,E,rf,16.25,10,{},feasible rounding
+evening,701,evening-701,50,S,rf,16.25,10,{},feasible rounding
+evening,701,evening-701,65,W,rf,16.5,10,{},feasible rounding
+evening,701,evening-701,80,N,rf,11.5,10,{},feasible rounding
+evening,701,evening-701,95,E,rf,10.25,10,{},feasible rounding
+evening,701,evening-701,110,S,rf,10.5,10,{},feasible rounding
+evening,701,evening-701,125,W,rf,12.5,10,{},feasible rounding
+evening,701,evening-701,140,N,rf,12.75,10,{},feasible rounding
+evening,701,evening-701,155,E,rf,13.5,10,{},feasible rounding
+evening,701,evening-701,170,S,rf,12.25,10,{},feasible rounding
+evening,701,evening-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+evening,701,evening-701,15,E,xgb,30,30,"{10: 0.7933303713798523, 30: 0.7842326164245605, 60: 0.8706984519958496}",
+evening,701,evening-701,50,S,xgb,10,10,"{10: 0.9019543528556824, 30: 1.0299566984176636, 60: 1.1449934244155884}",
+evening,701,evening-701,65,W,xgb,10,10,"{10: 0.9121425151824951, 30: 1.020583987236023, 60: 1.152238130569458}",
+evening,701,evening-701,80,N,xgb,10,10,"{10: 0.9298427700996399, 30: 1.0432683229446411, 60: 1.1302765607833862}",
+evening,701,evening-701,95,E,xgb,10,10,"{10: 1.0422955751419067, 30: 1.0891389846801758, 60: 1.197510004043579}",
+evening,701,evening-701,110,S,xgb,10,10,"{10: 1.0371721982955933, 30: 1.1055097579956055, 60: 1.2257635593414307}",
+evening,701,evening-701,125,W,xgb,10,10,"{10: 1.0599398612976074, 30: 1.1518133878707886, 60: 1.2600847482681274}",
+evening,701,evening-701,140,N,xgb,10,10,"{10: 1.0270235538482666, 30: 1.1089434623718262, 60: 1.2260199785232544}",
+evening,701,evening-701,155,E,xgb,10,10,"{10: 1.0855034589767456, 30: 1.1352618932724, 60: 1.2853070497512817}",
+evening,701,evening-701,170,S,xgb,10,10,"{10: 1.1391619443893433, 30: 1.1903364658355713, 60: 1.3020837306976318}",
+evening,702,evening-702,0,N,fixed,30,30,{},
+evening,702,evening-702,35,E,fixed,30,30,{},
+evening,702,evening-702,70,S,fixed,30,30,{},
+evening,702,evening-702,105,W,fixed,30,30,{},
+evening,702,evening-702,140,N,fixed,30,30,{},
+evening,702,evening-702,175,E,fixed,30,30,{},
+evening,702,evening-702,0,N,rule,10,10,{},
+evening,702,evening-702,15,E,rule,10.48342541436464,10,{},feasible rounding
+evening,702,evening-702,30,S,rule,10.966850828729282,10,{},feasible rounding
+evening,702,evening-702,45,W,rule,22.400552486187845,30,{},feasible rounding
+evening,702,evening-702,80,N,rule,17.13379373848987,10,{},feasible rounding
+evening,702,evening-702,95,E,rule,39.16804788213628,30,{},feasible rounding
+evening,702,evening-702,130,S,rule,58.78554327808471,60,{},feasible rounding
+evening,702,evening-702,0,N,rf,22.5,30,{},feasible rounding
+evening,702,evening-702,35,E,rf,15.0,10,{},feasible rounding
+evening,702,evening-702,50,S,rf,20.25,30,{},feasible rounding
+evening,702,evening-702,85,W,rf,13.25,10,{},feasible rounding
+evening,702,evening-702,100,N,rf,10.75,10,{},feasible rounding
+evening,702,evening-702,115,E,rf,11.5,10,{},feasible rounding
+evening,702,evening-702,130,S,rf,12.0,10,{},feasible rounding
+evening,702,evening-702,145,W,rf,12.75,10,{},feasible rounding
+evening,702,evening-702,160,N,rf,11.75,10,{},feasible rounding
+evening,702,evening-702,175,E,rf,15.25,10,{},feasible rounding
+evening,702,evening-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+evening,702,evening-702,15,E,xgb,10,10,"{10: 0.7795435190200806, 30: 0.7945227026939392, 60: 0.8389335870742798}",
+evening,702,evening-702,30,S,xgb,30,30,"{10: 0.8277124166488647, 30: 0.8158815503120422, 60: 0.8675315380096436}",
+evening,702,evening-702,65,W,xgb,10,10,"{10: 0.9753850102424622, 30: 0.9903875589370728, 60: 1.1422264575958252}",
+evening,702,evening-702,80,N,xgb,10,10,"{10: 0.9817990660667419, 30: 1.0733940601348877, 60: 1.1834889650344849}",
+evening,702,evening-702,95,E,xgb,10,10,"{10: 1.0782997608184814, 30: 1.1242698431015015, 60: 1.2271151542663574}",
+evening,702,evening-702,110,S,xgb,10,10,"{10: 1.093010663986206, 30: 1.1614432334899902, 60: 1.2352919578552246}",
+evening,702,evening-702,125,W,xgb,10,10,"{10: 1.1254998445510864, 30: 1.1832408905029297, 60: 1.3299695253372192}",
+evening,702,evening-702,140,N,xgb,10,10,"{10: 1.1315940618515015, 30: 1.1848064661026, 60: 1.2914873361587524}",
+evening,702,evening-702,155,E,xgb,10,10,"{10: 1.0894802808761597, 30: 1.1768053770065308, 60: 1.2203096151351929}",
+evening,702,evening-702,170,S,xgb,10,10,"{10: 1.1227099895477295, 30: 1.1783868074417114, 60: 1.2289880514144897}",
+ns,701,ns-701,0,N,fixed,30,30,{},
+ns,701,ns-701,35,E,fixed,30,30,{},
+ns,701,ns-701,70,S,fixed,30,30,{},
+ns,701,ns-701,105,W,fixed,30,30,{},
+ns,701,ns-701,140,N,fixed,30,30,{},
+ns,701,ns-701,175,E,fixed,30,30,{},
+ns,701,ns-701,0,N,rule,10,10,{},
+ns,701,ns-701,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,701,ns-701,30,S,rule,12.300092081031307,10,{},feasible rounding
+ns,701,ns-701,45,W,rule,12.883425414364641,10,{},feasible rounding
+ns,701,ns-701,60,N,rule,24.251012891344384,30,{},feasible rounding
+ns,701,ns-701,95,E,rule,20.900368324125232,30,{},feasible rounding
+ns,701,ns-701,130,S,rule,51.968600368324125,60,{},feasible rounding
+ns,701,ns-701,0,N,rf,22.5,30,{},feasible rounding
+ns,701,ns-701,35,E,rf,20.25,30,{},feasible rounding
+ns,701,ns-701,70,S,rf,23.25,30,{},feasible rounding
+ns,701,ns-701,105,W,rf,16.0,10,{},feasible rounding
+ns,701,ns-701,120,N,rf,22.5,30,{},feasible rounding
+ns,701,ns-701,155,E,rf,19.5,10,{},feasible rounding
+ns,701,ns-701,170,S,rf,17.0,10,{},feasible rounding
+ns,701,ns-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+ns,701,ns-701,15,E,xgb,30,30,"{10: 0.7956966757774353, 30: 0.7865989208221436, 60: 0.8358964920043945}",
+ns,701,ns-701,50,S,xgb,10,10,"{10: 0.8319445252418518, 30: 0.891749382019043, 60: 1.0309268236160278}",
+ns,701,ns-701,65,W,xgb,10,10,"{10: 0.8575857877731323, 30: 0.9883187413215637, 60: 1.0968618392944336}",
+ns,701,ns-701,80,N,xgb,10,10,"{10: 0.8828179836273193, 30: 1.0032947063446045, 60: 1.0932241678237915}",
+ns,701,ns-701,95,E,xgb,10,10,"{10: 0.896263599395752, 30: 1.0166023969650269, 60: 1.1553066968917847}",
+ns,701,ns-701,110,S,xgb,10,10,"{10: 0.8862541317939758, 30: 0.998017430305481, 60: 1.1429145336151123}",
+ns,701,ns-701,125,W,xgb,10,10,"{10: 0.8733092546463013, 30: 1.0296573638916016, 60: 1.147263526916504}",
+ns,701,ns-701,140,N,xgb,10,10,"{10: 0.9112042784690857, 30: 1.0011966228485107, 60: 1.049518346786499}",
+ns,701,ns-701,155,E,xgb,10,10,"{10: 1.0180777311325073, 30: 1.0517855882644653, 60: 1.133792757987976}",
+ns,701,ns-701,170,S,xgb,10,10,"{10: 0.949783205986023, 30: 1.0323596000671387, 60: 1.0789201259613037}",
+ns,702,ns-702,0,N,fixed,30,30,{},
+ns,702,ns-702,35,E,fixed,30,30,{},
+ns,702,ns-702,70,S,fixed,30,30,{},
+ns,702,ns-702,105,W,fixed,30,30,{},
+ns,702,ns-702,140,N,fixed,30,30,{},
+ns,702,ns-702,175,E,fixed,30,30,{},
+ns,702,ns-702,0,N,rule,10,10,{},
+ns,702,ns-702,15,E,rule,10,10,{},
+ns,702,ns-702,30,S,rule,16.717127071823207,10,{},feasible rounding
+ns,702,ns-702,45,W,rule,12.950184162062616,10,{},feasible rounding
+ns,702,ns-702,60,N,rule,18.717034990791895,10,{},feasible rounding
+ns,702,ns-702,75,E,rule,20.783701657458565,30,{},feasible rounding
+ns,702,ns-702,110,S,rule,51.50174953959484,60,{},feasible rounding
+ns,702,ns-702,175,W,rule,42.86777163904235,30,{},feasible rounding
+ns,702,ns-702,0,N,rf,22.5,30,{},feasible rounding
+ns,702,ns-702,35,E,rf,16.75,10,{},feasible rounding
+ns,702,ns-702,50,S,rf,14.5,10,{},feasible rounding
+ns,702,ns-702,65,W,rf,10.5,10,{},feasible rounding
+ns,702,ns-702,80,N,rf,13.25,10,{},feasible rounding
+ns,702,ns-702,95,E,rf,12.0,10,{},feasible rounding
+ns,702,ns-702,110,S,rf,15.5,10,{},feasible rounding
+ns,702,ns-702,125,W,rf,15.0,10,{},feasible rounding
+ns,702,ns-702,140,N,rf,17.25,10,{},feasible rounding
+ns,702,ns-702,155,E,rf,14.5,10,{},feasible rounding
+ns,702,ns-702,170,S,rf,22.5,30,{},feasible rounding
+ns,702,ns-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+ns,702,ns-702,15,E,xgb,10,10,"{10: 0.7671370506286621, 30: 0.787389874458313, 60: 0.8785091638565063}",
+ns,702,ns-702,30,S,xgb,30,30,"{10: 0.8058076500892639, 30: 0.7919385433197021, 60: 0.8874950408935547}",
+ns,702,ns-702,65,W,xgb,10,10,"{10: 0.8964629173278809, 30: 0.9985553026199341, 60: 1.1505063772201538}",
+ns,702,ns-702,80,N,xgb,10,10,"{10: 0.9466788172721863, 30: 1.0083277225494385, 60: 1.1415174007415771}",
+ns,702,ns-702,95,E,xgb,10,10,"{10: 0.9407999515533447, 30: 0.9987587332725525, 60: 1.1363492012023926}",
+ns,702,ns-702,110,S,xgb,10,10,"{10: 0.9069250226020813, 30: 1.0084325075149536, 60: 1.1443347930908203}",
+ns,702,ns-702,125,W,xgb,10,10,"{10: 0.9083094596862793, 30: 1.016896367073059, 60: 1.1627036333084106}",
+ns,702,ns-702,140,N,xgb,10,10,"{10: 0.9171346426010132, 30: 0.9973746538162231, 60: 1.0883294343948364}",
+ns,702,ns-702,155,E,xgb,10,10,"{10: 0.9679850339889526, 30: 1.0427250862121582, 60: 1.1370744705200195}",
+ns,702,ns-702,170,S,xgb,10,10,"{10: 0.9722012877464294, 30: 1.0596927404403687, 60: 1.1318048238754272}",
+ew,701,ew-701,0,N,fixed,30,30,{},
+ew,701,ew-701,35,E,fixed,30,30,{},
+ew,701,ew-701,70,S,fixed,30,30,{},
+ew,701,ew-701,105,W,fixed,30,30,{},
+ew,701,ew-701,140,N,fixed,30,30,{},
+ew,701,ew-701,175,E,fixed,30,30,{},
+ew,701,ew-701,0,N,rule,10,10,{},
+ew,701,ew-701,15,E,rule,10.48342541436464,10,{},feasible rounding
+ew,701,ew-701,30,S,rule,12.883425414364641,10,{},feasible rounding
+ew,701,ew-701,45,W,rule,24.850828729281773,30,{},feasible rounding
+ew,701,ew-701,80,N,rule,20.783701657458565,30,{},feasible rounding
+ew,701,ew-701,115,E,rule,55.901749539594846,60,{},feasible rounding
+ew,701,ew-701,0,N,rf,22.5,30,{},feasible rounding
+ew,701,ew-701,35,E,rf,14.5,10,{},feasible rounding
+ew,701,ew-701,50,S,rf,16.0,10,{},feasible rounding
+ew,701,ew-701,65,W,rf,16.0,10,{},feasible rounding
+ew,701,ew-701,80,N,rf,13.5,10,{},feasible rounding
+ew,701,ew-701,95,E,rf,13.0,10,{},feasible rounding
+ew,701,ew-701,110,S,rf,13.75,10,{},feasible rounding
+ew,701,ew-701,125,W,rf,13.75,10,{},feasible rounding
+ew,701,ew-701,140,N,rf,13.25,10,{},feasible rounding
+ew,701,ew-701,155,E,rf,13.75,10,{},feasible rounding
+ew,701,ew-701,170,S,rf,13.5,10,{},feasible rounding
+ew,701,ew-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+ew,701,ew-701,15,E,xgb,30,30,"{10: 0.8375560641288757, 30: 0.8309988379478455, 60: 0.9293571710586548}",
+ew,701,ew-701,50,S,xgb,10,10,"{10: 0.9225248098373413, 30: 1.0567004680633545, 60: 1.1754662990570068}",
+ew,701,ew-701,65,W,xgb,10,10,"{10: 0.9673153162002563, 30: 1.0588927268981934, 60: 1.2149713039398193}",
+ew,701,ew-701,80,N,xgb,10,10,"{10: 1.0333675146102905, 30: 1.0667824745178223, 60: 1.1776751279830933}",
+ew,701,ew-701,95,E,xgb,10,10,"{10: 1.0631980895996094, 30: 1.0956343412399292, 60: 1.213353157043457}",
+ew,701,ew-701,110,S,xgb,10,10,"{10: 1.029547929763794, 30: 1.138907790184021, 60: 1.2187961339950562}",
+ew,701,ew-701,125,W,xgb,10,10,"{10: 1.0059077739715576, 30: 1.1387897729873657, 60: 1.2515102624893188}",
+ew,701,ew-701,140,N,xgb,10,10,"{10: 1.0833263397216797, 30: 1.147843360900879, 60: 1.2260949611663818}",
+ew,701,ew-701,155,E,xgb,10,10,"{10: 1.087701678276062, 30: 1.130123496055603, 60: 1.208375096321106}",
+ew,701,ew-701,170,S,xgb,10,10,"{10: 1.0725772380828857, 30: 1.1405445337295532, 60: 1.2187961339950562}",
+ew,702,ew-702,0,N,fixed,30,30,{},
+ew,702,ew-702,35,E,fixed,30,30,{},
+ew,702,ew-702,70,S,fixed,30,30,{},
+ew,702,ew-702,105,W,fixed,30,30,{},
+ew,702,ew-702,140,N,fixed,30,30,{},
+ew,702,ew-702,175,E,fixed,30,30,{},
+ew,702,ew-702,0,N,rule,10,10,{},
+ew,702,ew-702,15,E,rule,13.850276243093923,10,{},feasible rounding
+ew,702,ew-702,30,S,rule,11.450276243093922,10,{},feasible rounding
+ew,702,ew-702,45,W,rule,28.45101289134438,30,{},feasible rounding
+ew,702,ew-702,80,N,rule,14.283517495395948,10,{},feasible rounding
+ew,702,ew-702,95,E,rule,60,60,{},
+ew,702,ew-702,160,S,rule,32.283977900552486,30,{},feasible rounding
+ew,702,ew-702,0,N,rf,22.5,30,{},feasible rounding
+ew,702,ew-702,35,E,rf,13.75,10,{},feasible rounding
+ew,702,ew-702,50,S,rf,14.75,10,{},feasible rounding
+ew,702,ew-702,65,W,rf,14.25,10,{},feasible rounding
+ew,702,ew-702,80,N,rf,12.0,10,{},feasible rounding
+ew,702,ew-702,95,E,rf,14.0,10,{},feasible rounding
+ew,702,ew-702,110,S,rf,12.75,10,{},feasible rounding
+ew,702,ew-702,125,W,rf,14.0,10,{},feasible rounding
+ew,702,ew-702,140,N,rf,12.5,10,{},feasible rounding
+ew,702,ew-702,155,E,rf,13.75,10,{},feasible rounding
+ew,702,ew-702,170,S,rf,13.25,10,{},feasible rounding
+ew,702,ew-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+ew,702,ew-702,15,E,xgb,30,30,"{10: 0.7999287843704224, 30: 0.7915257215499878, 60: 0.8870822191238403}",
+ew,702,ew-702,50,S,xgb,10,10,"{10: 1.0347692966461182, 30: 1.1158465147018433, 60: 1.277342438697815}",
+ew,702,ew-702,65,W,xgb,10,10,"{10: 0.9742417335510254, 30: 1.1089588403701782, 60: 1.2916653156280518}",
+ew,702,ew-702,80,N,xgb,10,10,"{10: 1.0323188304901123, 30: 1.1047998666763306, 60: 1.259687066078186}",
+ew,702,ew-702,95,E,xgb,10,10,"{10: 1.0568633079528809, 30: 1.1022623777389526, 60: 1.257149577140808}",
+ew,702,ew-702,110,S,xgb,10,10,"{10: 1.0407886505126953, 30: 1.1199183464050293, 60: 1.2725841999053955}",
+ew,702,ew-702,125,W,xgb,10,10,"{10: 1.0744467973709106, 30: 1.12553071975708, 60: 1.2781965732574463}",
+ew,702,ew-702,140,N,xgb,10,10,"{10: 1.0757516622543335, 30: 1.1442670822143555, 60: 1.2225186824798584}",
+ew,702,ew-702,155,E,xgb,10,10,"{10: 1.0747257471084595, 30: 1.1397908926010132, 60: 1.2002424001693726}",
+ew,702,ew-702,170,S,xgb,10,10,"{10: 1.0666983127593994, 30: 1.1384949684143066, 60: 1.2183833122253418}",
+surge,701,surge-701,0,N,fixed,30,30,{},
+surge,701,surge-701,35,E,fixed,30,30,{},
+surge,701,surge-701,70,S,fixed,30,30,{},
+surge,701,surge-701,105,W,fixed,30,30,{},
+surge,701,surge-701,140,N,fixed,30,30,{},
+surge,701,surge-701,175,E,fixed,30,30,{},
+surge,701,surge-701,0,N,rule,10,10,{},
+surge,701,surge-701,15,E,rule,10,10,{},
+surge,701,surge-701,30,S,rule,10.966850828729282,10,{},feasible rounding
+surge,701,surge-701,45,W,rule,13.850276243093923,10,{},feasible rounding
+surge,701,surge-701,60,N,rule,15.833609576427257,10,{},feasible rounding
+surge,701,surge-701,75,E,rule,19.600552486187844,10,{},feasible rounding
+surge,701,surge-701,90,S,rule,14.317127071823204,10,{},feasible rounding
+surge,701,surge-701,105,W,rule,31.751197053406997,30,{},feasible rounding
+surge,701,surge-701,140,N,rule,34.25101289134439,30,{},feasible rounding
+surge,701,surge-701,175,E,rule,40.30110497237569,30,{},feasible rounding
+surge,701,surge-701,0,N,rf,22.5,30,{},feasible rounding
+surge,701,surge-701,35,E,rf,18.0,10,{},feasible rounding
+surge,701,surge-701,50,S,rf,17.0,10,{},feasible rounding
+surge,701,surge-701,65,W,rf,11.5,10,{},feasible rounding
+surge,701,surge-701,80,N,rf,10.5,10,{},feasible rounding
+surge,701,surge-701,95,E,rf,10.25,10,{},feasible rounding
+surge,701,surge-701,110,S,rf,17.75,10,{},feasible rounding
+surge,701,surge-701,125,W,rf,13.75,10,{},feasible rounding
+surge,701,surge-701,140,N,rf,15.25,10,{},feasible rounding
+surge,701,surge-701,155,E,rf,11.25,10,{},feasible rounding
+surge,701,surge-701,170,S,rf,11.25,10,{},feasible rounding
+surge,701,surge-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+surge,701,surge-701,15,E,xgb,10,10,"{10: 0.7730159163475037, 30: 0.7878026962280273, 60: 0.8417536616325378}",
+surge,701,surge-701,30,S,xgb,30,30,"{10: 0.7734465599060059, 30: 0.7643488049507141, 60: 0.8508146405220032}",
+surge,701,surge-701,65,W,xgb,10,10,"{10: 0.898492693901062, 30: 1.0030139684677124, 60: 1.1258258819580078}",
+surge,701,surge-701,80,N,xgb,10,10,"{10: 0.9070562124252319, 30: 1.0172978639602661, 60: 1.1106891632080078}",
+surge,701,surge-701,95,E,xgb,10,10,"{10: 0.9362493753433228, 30: 0.9865609407424927, 60: 1.1317312717437744}",
+surge,701,surge-701,110,S,xgb,10,10,"{10: 0.8634335398674011, 30: 0.980868935585022, 60: 1.104811668395996}",
+surge,701,surge-701,125,W,xgb,10,10,"{10: 0.9280804395675659, 30: 1.0152058601379395, 60: 1.1048277616500854}",
+surge,701,surge-701,140,N,xgb,10,10,"{10: 0.9670840501785278, 30: 1.002212643623352, 60: 1.124214768409729}",
+surge,701,surge-701,155,E,xgb,10,10,"{10: 1.0748231410980225, 30: 1.1319983005523682, 60: 1.2122043371200562}",
+surge,701,surge-701,170,S,xgb,10,10,"{10: 1.065462589263916, 30: 1.1034369468688965, 60: 1.2186243534088135}",
+surge,702,surge-702,0,N,fixed,30,30,{},
+surge,702,surge-702,35,E,fixed,30,30,{},
+surge,702,surge-702,70,S,fixed,30,30,{},
+surge,702,surge-702,105,W,fixed,30,30,{},
+surge,702,surge-702,140,N,fixed,30,30,{},
+surge,702,surge-702,175,E,fixed,30,30,{},
+surge,702,surge-702,0,N,rule,10,10,{},
+surge,702,surge-702,15,E,rule,15.766850828729282,10,{},feasible rounding
+surge,702,surge-702,30,S,rule,12.383425414364641,10,{},feasible rounding
+surge,702,surge-702,45,W,rule,10.48342541436464,10,{},feasible rounding
+surge,702,surge-702,60,N,rule,15.350184162062616,10,{},feasible rounding
+surge,702,surge-702,75,E,rule,20.200460405156537,30,{},feasible rounding
+surge,702,surge-702,110,S,rule,41.05202578268876,30,{},feasible rounding
+surge,702,surge-702,145,W,rule,48.15156537753223,60,{},feasible rounding
+surge,702,surge-702,0,N,rf,22.5,30,{},feasible rounding
+surge,702,surge-702,35,E,rf,15.25,10,{},feasible rounding
+surge,702,surge-702,50,S,rf,20.25,30,{},feasible rounding
+surge,702,surge-702,85,W,rf,10.5,10,{},feasible rounding
+surge,702,surge-702,100,N,rf,10.5,10,{},feasible rounding
+surge,702,surge-702,115,E,rf,10.0,10,{},
+surge,702,surge-702,130,S,rf,11.25,10,{},feasible rounding
+surge,702,surge-702,145,W,rf,11.0,10,{},feasible rounding
+surge,702,surge-702,160,N,rf,12.75,10,{},feasible rounding
+surge,702,surge-702,175,E,rf,12.0,10,{},feasible rounding
+surge,702,surge-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+surge,702,surge-702,15,E,xgb,30,30,"{10: 0.8375560641288757, 30: 0.8281970024108887, 60: 0.8893870711326599}",
+surge,702,surge-702,50,S,xgb,10,10,"{10: 0.7908962368965149, 30: 0.8163018226623535, 60: 0.9074211120605469}",
+surge,702,surge-702,65,W,xgb,10,10,"{10: 0.8519762754440308, 30: 0.878654956817627, 60: 1.007507562637329}",
+surge,702,surge-702,80,N,xgb,10,10,"{10: 0.8886995911598206, 30: 0.9147753715515137, 60: 1.0865596532821655}",
+surge,702,surge-702,95,E,xgb,10,10,"{10: 0.9702075123786926, 30: 1.0358483791351318, 60: 1.1853489875793457}",
+surge,702,surge-702,110,S,xgb,10,10,"{10: 1.0499813556671143, 30: 1.1010364294052124, 60: 1.2481772899627686}",
+surge,702,surge-702,125,W,xgb,10,10,"{10: 1.089147925376892, 30: 1.1467134952545166, 60: 1.2932024002075195}",
+surge,702,surge-702,140,N,xgb,10,10,"{10: 1.1116746664047241, 30: 1.1540440320968628, 60: 1.2540099620819092}",
+surge,702,surge-702,155,E,xgb,10,10,"{10: 1.0816704034805298, 30: 1.1439226865768433, 60: 1.2577416896820068}",
+surge,702,surge-702,170,S,xgb,10,10,"{10: 1.1144498586654663, 30: 1.1874603033065796, 60: 1.2679908275604248}",
+asymmetric,701,asymmetric-701,0,N,fixed,30,30,{},
+asymmetric,701,asymmetric-701,35,E,fixed,30,30,{},
+asymmetric,701,asymmetric-701,70,S,fixed,30,30,{},
+asymmetric,701,asymmetric-701,105,W,fixed,30,30,{},
+asymmetric,701,asymmetric-701,140,N,fixed,30,30,{},
+asymmetric,701,asymmetric-701,175,E,fixed,30,30,{},
+asymmetric,701,asymmetric-701,0,N,rule,10,10,{},
+asymmetric,701,asymmetric-701,15,E,rule,12.883425414364641,10,{},feasible rounding
+asymmetric,701,asymmetric-701,30,S,rule,10,10,{},
+asymmetric,701,asymmetric-701,45,W,rule,10,10,{},
+asymmetric,701,asymmetric-701,60,N,rule,34.784622467771634,30,{},feasible rounding
+asymmetric,701,asymmetric-701,95,E,rule,26.21731123388582,30,{},feasible rounding
+asymmetric,701,asymmetric-701,130,S,rule,30.517403314917125,30,{},feasible rounding
+asymmetric,701,asymmetric-701,165,W,rule,27.71731123388582,30,{},feasible rounding
+asymmetric,701,asymmetric-701,0,N,rf,22.5,30,{},feasible rounding
+asymmetric,701,asymmetric-701,35,E,rf,21.25,30,{},feasible rounding
+asymmetric,701,asymmetric-701,70,S,rf,18.25,10,{},feasible rounding
+asymmetric,701,asymmetric-701,85,W,rf,15.75,10,{},feasible rounding
+asymmetric,701,asymmetric-701,100,N,rf,22.0,30,{},feasible rounding
+asymmetric,701,asymmetric-701,135,E,rf,11.25,10,{},feasible rounding
+asymmetric,701,asymmetric-701,150,S,rf,16.0,10,{},feasible rounding
+asymmetric,701,asymmetric-701,165,W,rf,15.0,10,{},feasible rounding
+asymmetric,701,asymmetric-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+asymmetric,701,asymmetric-701,15,E,xgb,30,30,"{10: 0.7665209174156189, 30: 0.7574231624603271, 60: 0.7966797947883606}",
+asymmetric,701,asymmetric-701,50,S,xgb,10,10,"{10: 0.8175485134124756, 30: 0.9841850996017456, 60: 1.067458152770996}",
+asymmetric,701,asymmetric-701,65,W,xgb,10,10,"{10: 0.9177454113960266, 30: 1.055716633796692, 60: 1.1248888969421387}",
+asymmetric,701,asymmetric-701,80,N,xgb,10,10,"{10: 0.9585253000259399, 30: 1.0805928707122803, 60: 1.1771413087844849}",
+asymmetric,701,asymmetric-701,95,E,xgb,10,10,"{10: 0.9707775115966797, 30: 1.0772420167922974, 60: 1.2010165452957153}",
+asymmetric,701,asymmetric-701,110,S,xgb,10,10,"{10: 1.05301833152771, 30: 1.087415099143982, 60: 1.208362340927124}",
+asymmetric,701,asymmetric-701,125,W,xgb,10,10,"{10: 1.0500245094299316, 30: 1.0991731882095337, 60: 1.1620365381240845}",
+asymmetric,701,asymmetric-701,140,N,xgb,10,10,"{10: 0.8868786692619324, 30: 1.0256913900375366, 60: 1.1091842651367188}",
+asymmetric,701,asymmetric-701,155,E,xgb,10,10,"{10: 0.9564970135688782, 30: 1.0723165273666382, 60: 1.1414562463760376}",
+asymmetric,701,asymmetric-701,170,S,xgb,10,10,"{10: 0.9789832830429077, 30: 0.9990365505218506, 60: 1.0678743124008179}",
+asymmetric,702,asymmetric-702,0,N,fixed,30,30,{},
+asymmetric,702,asymmetric-702,35,E,fixed,30,30,{},
+asymmetric,702,asymmetric-702,70,S,fixed,30,30,{},
+asymmetric,702,asymmetric-702,105,W,fixed,30,30,{},
+asymmetric,702,asymmetric-702,140,N,fixed,30,30,{},
+asymmetric,702,asymmetric-702,175,E,fixed,30,30,{},
+asymmetric,702,asymmetric-702,0,N,rule,10,10,{},
+asymmetric,702,asymmetric-702,15,E,rule,10.966850828729282,10,{},feasible rounding
+asymmetric,702,asymmetric-702,30,S,rule,11.450276243093922,10,{},feasible rounding
+asymmetric,702,asymmetric-702,45,W,rule,13.383425414364641,10,{},feasible rounding
+asymmetric,702,asymmetric-702,60,N,rule,25.534069981583794,30,{},feasible rounding
+asymmetric,702,asymmetric-702,95,E,rule,26.000460405156538,30,{},feasible rounding
+asymmetric,702,asymmetric-702,130,S,rule,34.33397790055248,30,{},feasible rounding
+asymmetric,702,asymmetric-702,165,W,rule,23.81694290976059,30,{},feasible rounding
+asymmetric,702,asymmetric-702,0,N,rf,22.5,30,{},feasible rounding
+asymmetric,702,asymmetric-702,35,E,rf,12.0,10,{},feasible rounding
+asymmetric,702,asymmetric-702,50,S,rf,15.5,10,{},feasible rounding
+asymmetric,702,asymmetric-702,65,W,rf,11.5,10,{},feasible rounding
+asymmetric,702,asymmetric-702,80,N,rf,14.0,10,{},feasible rounding
+asymmetric,702,asymmetric-702,95,E,rf,13.0,10,{},feasible rounding
+asymmetric,702,asymmetric-702,110,S,rf,22.75,30,{},feasible rounding
+asymmetric,702,asymmetric-702,145,W,rf,17.75,10,{},feasible rounding
+asymmetric,702,asymmetric-702,160,N,rf,22.75,30,{},feasible rounding
+asymmetric,702,asymmetric-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+asymmetric,702,asymmetric-702,15,E,xgb,10,10,"{10: 0.7793658375740051, 30: 0.799618661403656, 60: 0.8979769945144653}",
+asymmetric,702,asymmetric-702,30,S,xgb,10,10,"{10: 0.7915794253349304, 30: 0.8063662052154541, 60: 0.9047245383262634}",
+asymmetric,702,asymmetric-702,45,W,xgb,10,10,"{10: 0.8840237855911255, 30: 1.0316897630691528, 60: 1.1452867984771729}",
+asymmetric,702,asymmetric-702,60,N,xgb,10,10,"{10: 0.9098339080810547, 30: 0.9907151460647583, 60: 1.1266920566558838}",
+asymmetric,702,asymmetric-702,75,E,xgb,10,10,"{10: 0.9383913278579712, 30: 0.9604899883270264, 60: 1.081375002861023}",
+asymmetric,702,asymmetric-702,90,S,xgb,10,10,"{10: 0.7952171564102173, 30: 0.8674206137657166, 60: 1.022011399269104}",
+asymmetric,702,asymmetric-702,105,W,xgb,10,10,"{10: 0.8225595355033875, 30: 0.9707669019699097, 60: 1.0950266122817993}",
+asymmetric,702,asymmetric-702,120,N,xgb,30,30,"{10: 0.8484691381454468, 30: 0.8431988954544067, 60: 0.9278585314750671}",
+asymmetric,702,asymmetric-702,155,E,xgb,10,10,"{10: 0.8900542855262756, 30: 1.0432229042053223, 60: 1.120294213294983}",
+asymmetric,702,asymmetric-702,170,S,xgb,10,10,"{10: 0.8571457862854004, 30: 1.0099705457687378, 60: 1.1146999597549438}",
+varying,701,varying-701,0,N,fixed,30,30,{},
+varying,701,varying-701,35,E,fixed,30,30,{},
+varying,701,varying-701,70,S,fixed,30,30,{},
+varying,701,varying-701,105,W,fixed,30,30,{},
+varying,701,varying-701,140,N,fixed,30,30,{},
+varying,701,varying-701,175,E,fixed,30,30,{},
+varying,701,varying-701,0,N,rule,10,10,{},
+varying,701,varying-701,15,E,rule,10,10,{},
+varying,701,varying-701,30,S,rule,16.733701657458564,10,{},feasible rounding
+varying,701,varying-701,45,W,rule,14.333701657458564,10,{},feasible rounding
+varying,701,varying-701,60,N,rule,28.517863720073663,30,{},feasible rounding
+varying,701,varying-701,95,E,rule,41.13471454880295,30,{},feasible rounding
+varying,701,varying-701,130,S,rule,33.4841620626151,30,{},feasible rounding
+varying,701,varying-701,165,W,rule,46.80138121546962,60,{},feasible rounding
+varying,701,varying-701,0,N,rf,22.5,30,{},feasible rounding
+varying,701,varying-701,35,E,rf,19.75,10,{},feasible rounding
+varying,701,varying-701,50,S,rf,16.5,10,{},feasible rounding
+varying,701,varying-701,65,W,rf,12.0,10,{},feasible rounding
+varying,701,varying-701,80,N,rf,13.5,10,{},feasible rounding
+varying,701,varying-701,95,E,rf,10.75,10,{},feasible rounding
+varying,701,varying-701,110,S,rf,12.0,10,{},feasible rounding
+varying,701,varying-701,125,W,rf,12.25,10,{},feasible rounding
+varying,701,varying-701,140,N,rf,11.75,10,{},feasible rounding
+varying,701,varying-701,155,E,rf,10.75,10,{},feasible rounding
+varying,701,varying-701,170,S,rf,12.75,10,{},feasible rounding
+varying,701,varying-701,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+varying,701,varying-701,15,E,xgb,10,10,"{10: 0.7340648174285889, 30: 0.7463110685348511, 60: 0.7883695363998413}",
+varying,701,varying-701,30,S,xgb,10,10,"{10: 0.7633017301559448, 30: 0.7727461457252502, 60: 0.8243362903594971}",
+varying,701,varying-701,45,W,xgb,10,10,"{10: 0.9569798111915588, 30: 1.0511322021484375, 60: 1.162161111831665}",
+varying,701,varying-701,60,N,xgb,10,10,"{10: 0.9713343977928162, 30: 1.0693281888961792, 60: 1.2219141721725464}",
+varying,701,varying-701,75,E,xgb,10,10,"{10: 1.021301031112671, 30: 1.1138015985488892, 60: 1.2325794696807861}",
+varying,701,varying-701,90,S,xgb,10,10,"{10: 1.039050579071045, 30: 1.1502941846847534, 60: 1.239061951637268}",
+varying,701,varying-701,105,W,xgb,10,10,"{10: 1.1012425422668457, 30: 1.173592209815979, 60: 1.2623599767684937}",
+varying,701,varying-701,120,N,xgb,10,10,"{10: 1.0336718559265137, 30: 1.0571054220199585, 60: 1.1802618503570557}",
+varying,701,varying-701,135,E,xgb,10,10,"{10: 0.9528019428253174, 30: 0.9818183183670044, 60: 1.0985389947891235}",
+varying,701,varying-701,150,S,xgb,10,10,"{10: 1.0380957126617432, 30: 1.103803277015686, 60: 1.218273639678955}",
+varying,701,varying-701,165,W,xgb,10,10,"{10: 1.0688302516937256, 30: 1.1509130001068115, 60: 1.3187631368637085}",
+varying,702,varying-702,0,N,fixed,30,30,{},
+varying,702,varying-702,35,E,fixed,30,30,{},
+varying,702,varying-702,70,S,fixed,30,30,{},
+varying,702,varying-702,105,W,fixed,30,30,{},
+varying,702,varying-702,140,N,fixed,30,30,{},
+varying,702,varying-702,175,E,fixed,30,30,{},
+varying,702,varying-702,0,N,rule,10,10,{},
+varying,702,varying-702,15,E,rule,13.366850828729282,10,{},feasible rounding
+varying,702,varying-702,30,S,rule,11.933701657458563,10,{},feasible rounding
+varying,702,varying-702,45,W,rule,12.883425414364641,10,{},feasible rounding
+varying,702,varying-702,60,N,rule,13.283517495395948,10,{},feasible rounding
+varying,702,varying-702,75,E,rule,21.600552486187844,30,{},feasible rounding
+varying,702,varying-702,110,S,rule,30.517311233885817,30,{},feasible rounding
+varying,702,varying-702,145,W,rule,30.667403314917124,30,{},feasible rounding
+varying,702,varying-702,0,N,rf,22.5,30,{},feasible rounding
+varying,702,varying-702,35,E,rf,16.0,10,{},feasible rounding
+varying,702,varying-702,50,S,rf,22.75,30,{},feasible rounding
+varying,702,varying-702,85,W,rf,10.75,10,{},feasible rounding
+varying,702,varying-702,100,N,rf,10.5,10,{},feasible rounding
+varying,702,varying-702,115,E,rf,10.25,10,{},feasible rounding
+varying,702,varying-702,130,S,rf,19.0,10,{},feasible rounding
+varying,702,varying-702,145,W,rf,12.25,10,{},feasible rounding
+varying,702,varying-702,160,N,rf,12.75,10,{},feasible rounding
+varying,702,varying-702,175,E,rf,10.5,10,{},feasible rounding
+varying,702,varying-702,0,N,xgb,10,10,"{10: 0.8047643303871155, 30: 0.8268629908561707, 60: 0.8808139562606812}",
+varying,702,varying-702,15,E,xgb,30,30,"{10: 0.7935940623283386, 30: 0.785190999507904, 60: 0.8807474970817566}",
+varying,702,varying-702,50,S,xgb,10,10,"{10: 0.7830164432525635, 30: 0.8078292608261108, 60: 0.9170413613319397}",
+varying,702,varying-702,65,W,xgb,10,10,"{10: 0.8359655737876892, 30: 0.8654804825782776, 60: 0.96274334192276}",
+varying,702,varying-702,80,N,xgb,10,10,"{10: 0.7975078821182251, 30: 0.9013547897338867, 60: 1.0356069803237915}",
+varying,702,varying-702,95,E,xgb,10,10,"{10: 0.9912505745887756, 30: 1.110823154449463, 60: 1.2283387184143066}",
+varying,702,varying-702,110,S,xgb,10,10,"{10: 0.894321858882904, 30: 1.016347050666809, 60: 1.1255658864974976}",
+varying,702,varying-702,125,W,xgb,10,10,"{10: 0.8474300503730774, 30: 0.9863737225532532, 60: 1.105334997177124}",
+varying,702,varying-702,140,N,xgb,10,10,"{10: 0.8625431656837463, 30: 0.897059440612793, 60: 1.1141914129257202}",
+varying,702,varying-702,155,E,xgb,10,10,"{10: 0.9661444425582886, 30: 1.0581814050674438, 60: 1.179020643234253}",
+varying,702,varying-702,170,S,xgb,10,10,"{10: 0.9892187714576721, 30: 1.0671354532241821, 60: 1.1772563457489014}",

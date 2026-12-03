@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connections>
+  <connection from="Nin" to="Eout" fromLane="0" toLane="0" />
+  <connection from="Nin" to="Sout" fromLane="0" toLane="0" />
+  <connection from="Nin" to="Wout" fromLane="1" toLane="1" />
+  <connection from="Ein" to="Sout" fromLane="0" toLane="0" />
+  <connection from="Ein" to="Wout" fromLane="0" toLane="0" />
+  <connection from="Ein" to="Nout" fromLane="1" toLane="1" />
+  <connection from="Sin" to="Wout" fromLane="0" toLane="0" />
+  <connection from="Sin" to="Nout" fromLane="0" toLane="0" />
+  <connection from="Sin" to="Eout" fromLane="1" toLane="1" />
+  <connection from="Win" to="Nout" fromLane="0" toLane="0" />
+  <connection from="Win" to="Eout" fromLane="0" toLane="0" />
+  <connection from="Win" to="Sout" fromLane="1" toLane="1" />
+</connections>

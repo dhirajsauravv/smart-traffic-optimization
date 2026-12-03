@@ -1,0 +1,949 @@
+scenario,seed,episode,time,approach,policy,requested,green,costs,override
+low,101,low-101,0,N,rule,10,10,{},
+low,101,low-101,15,E,rule,10,10,{},
+low,101,low-101,30,S,rule,10.48342541436464,10,{},feasible rounding
+low,101,low-101,45,W,rule,10,10,{},
+low,101,low-101,60,N,rule,14.083701657458564,10,{},feasible rounding
+low,101,low-101,75,E,rule,17.583609576427257,20,{},feasible rounding
+low,101,low-101,100,S,rule,22.767127071823207,20,{},feasible rounding
+low,101,low-101,125,W,rule,19.25027624309392,20,{},feasible rounding
+low,101,low-101,150,N,rule,26.983885819521177,30,{},feasible rounding
+low,101,low-101,185,E,rule,27.2670349907919,30,{},feasible rounding
+low,101,low-101,220,S,rule,19.55009208103131,20,{},feasible rounding
+low,101,low-101,245,W,rule,19.80036832412523,20,{},feasible rounding
+low,101,low-101,270,N,rule,24.517127071823207,20,{},feasible rounding
+low,101,low-101,295,E,rule,17.55009208103131,20,{},feasible rounding
+low,101,low-101,320,S,rule,24.85046040515654,20,{},feasible rounding
+low,101,low-101,345,W,rule,19.400276243093924,20,{},feasible rounding
+low,101,low-101,370,N,rule,24.95036832412523,20,{},feasible rounding
+low,101,low-101,395,E,rule,12.783517495395948,10,{},feasible rounding
+low,101,low-101,410,S,rule,19.467034990791895,20,{},feasible rounding
+low,101,low-101,435,W,rule,21.733609576427256,20,{},feasible rounding
+low,101,low-101,460,N,rule,19.516850828729282,20,{},feasible rounding
+low,102,low-102,0,N,rule,10,10,{},
+low,102,low-102,15,E,rule,10,10,{},
+low,102,low-102,30,S,rule,10,10,{},
+low,102,low-102,45,W,rule,10.48342541436464,10,{},feasible rounding
+low,102,low-102,60,N,rule,17.333609576427257,20,{},feasible rounding
+low,102,low-102,85,E,rule,24.483885819521177,20,{},feasible rounding
+low,102,low-102,110,S,rule,13.200184162062616,10,{},feasible rounding
+low,102,low-102,125,W,rule,17.366850828729284,20,{},feasible rounding
+low,102,low-102,150,N,rule,23.733885819521177,20,{},feasible rounding
+low,102,low-102,175,E,rule,15.533517495395948,20,{},feasible rounding
+low,102,low-102,200,S,rule,23.767219152854512,20,{},feasible rounding
+low,102,low-102,225,W,rule,10.966850828729282,10,{},feasible rounding
+low,102,low-102,240,N,rule,15.600184162062616,20,{},feasible rounding
+low,102,low-102,265,E,rule,21.80036832412523,20,{},feasible rounding
+low,102,low-102,290,S,rule,10.966850828729282,10,{},feasible rounding
+low,102,low-102,305,W,rule,19.68351749539595,20,{},feasible rounding
+low,102,low-102,330,N,rule,21.81694290976059,20,{},feasible rounding
+low,102,low-102,355,E,rule,12.883425414364641,10,{},feasible rounding
+low,102,low-102,370,S,rule,16.216758747697973,20,{},feasible rounding
+low,102,low-102,395,W,rule,16.583609576427257,20,{},feasible rounding
+low,102,low-102,420,N,rule,18.516850828729282,20,{},feasible rounding
+low,102,low-102,445,E,rule,23.783701657458565,20,{},feasible rounding
+low,102,low-102,470,S,rule,15.016942909760589,20,{},feasible rounding
+low,103,low-103,0,N,rule,10,10,{},
+low,103,low-103,15,E,rule,10.966850828729282,10,{},feasible rounding
+low,103,low-103,30,S,rule,10,10,{},
+low,103,low-103,45,W,rule,13.133425414364641,10,{},feasible rounding
+low,103,low-103,60,N,rule,10,10,{},
+low,103,low-103,75,E,rule,24.333793738489874,20,{},feasible rounding
+low,103,low-103,100,S,rule,15.350184162062616,20,{},feasible rounding
+low,103,low-103,125,W,rule,19.56694290976059,20,{},feasible rounding
+low,103,low-103,150,N,rule,17.283885819521178,20,{},feasible rounding
+low,103,low-103,175,E,rule,18.01694290976059,20,{},feasible rounding
+low,103,low-103,200,S,rule,18.900368324125232,20,{},feasible rounding
+low,103,low-103,225,W,rule,22.58388581952118,20,{},feasible rounding
+low,103,low-103,250,N,rule,26.567219152854513,30,{},feasible rounding
+low,103,low-103,285,E,rule,17.63342541436464,20,{},feasible rounding
+low,103,low-103,310,S,rule,27.400552486187845,30,{},feasible rounding
+low,103,low-103,345,W,rule,32.26731123388582,30,{},feasible rounding
+low,103,low-103,380,N,rule,24.667219152854514,20,{},feasible rounding
+low,103,low-103,405,E,rule,10,10,{},
+low,103,low-103,420,S,rule,23.817127071823204,20,{},feasible rounding
+low,103,low-103,445,W,rule,26.833793738489874,30,{},feasible rounding
+low,104,low-104,0,N,rule,10,10,{},
+low,104,low-104,15,E,rule,10.48342541436464,10,{},feasible rounding
+low,104,low-104,30,S,rule,10,10,{},
+low,104,low-104,45,W,rule,16.30046040515654,20,{},feasible rounding
+low,104,low-104,70,N,rule,10,10,{},
+low,104,low-104,85,E,rule,17.033517495395948,20,{},feasible rounding
+low,104,low-104,110,S,rule,23.56731123388582,20,{},feasible rounding
+low,104,low-104,135,W,rule,16.51694290976059,20,{},feasible rounding
+low,104,low-104,160,N,rule,23.73397790055249,20,{},feasible rounding
+low,104,low-104,185,E,rule,18.783517495395948,20,{},feasible rounding
+low,104,low-104,210,S,rule,14.266942909760589,10,{},feasible rounding
+low,104,low-104,225,W,rule,15.016942909760589,20,{},feasible rounding
+low,104,low-104,250,N,rule,14.216758747697975,10,{},feasible rounding
+low,104,low-104,265,E,rule,16.13342541436464,20,{},feasible rounding
+low,104,low-104,290,S,rule,22.217034990791895,20,{},feasible rounding
+low,104,low-104,315,W,rule,16.033517495395948,20,{},feasible rounding
+low,104,low-104,340,N,rule,19.083609576427257,20,{},feasible rounding
+low,104,low-104,365,E,rule,18.866850828729284,20,{},feasible rounding
+low,104,low-104,390,S,rule,20.583609576427257,20,{},feasible rounding
+low,104,low-104,415,W,rule,23.783701657458565,20,{},feasible rounding
+low,104,low-104,440,N,rule,29.283977900552486,30,{},feasible rounding
+low,104,low-104,475,E,rule,32.00073664825046,30,{},feasible rounding
+low,105,low-105,0,N,rule,10,10,{},
+low,105,low-105,15,E,rule,13.366850828729282,10,{},feasible rounding
+low,105,low-105,30,S,rule,10,10,{},
+low,105,low-105,45,W,rule,18.05036832412523,20,{},feasible rounding
+low,105,low-105,70,N,rule,13.366850828729282,10,{},feasible rounding
+low,105,low-105,85,E,rule,27.700644567219154,30,{},feasible rounding
+low,105,low-105,120,S,rule,13.033517495395948,10,{},feasible rounding
+low,105,low-105,135,W,rule,17.083701657458562,20,{},feasible rounding
+low,105,low-105,160,N,rule,26.750460405156538,30,{},feasible rounding
+low,105,low-105,195,E,rule,21.233609576427256,20,{},feasible rounding
+low,105,low-105,220,S,rule,10,10,{},
+low,105,low-105,235,W,rule,10,10,{},
+low,105,low-105,250,N,rule,10.48342541436464,10,{},feasible rounding
+low,105,low-105,265,E,rule,17.600184162062614,20,{},feasible rounding
+low,105,low-105,290,S,rule,11.450276243093922,10,{},feasible rounding
+low,105,low-105,305,W,rule,10,10,{},
+low,105,low-105,320,N,rule,17.516850828729282,20,{},feasible rounding
+low,105,low-105,345,E,rule,20.733609576427256,20,{},feasible rounding
+low,105,low-105,370,S,rule,30.183977900552485,30,{},feasible rounding
+low,105,low-105,405,W,rule,18.25027624309392,20,{},feasible rounding
+low,105,low-105,430,N,rule,22.06694290976059,20,{},feasible rounding
+low,105,low-105,455,E,rule,27.950644567219154,30,{},feasible rounding
+low,106,low-106,0,N,rule,10,10,{},
+low,106,low-106,15,E,rule,10,10,{},
+low,106,low-106,30,S,rule,13.350276243093923,10,{},feasible rounding
+low,106,low-106,45,W,rule,10.48342541436464,10,{},feasible rounding
+low,106,low-106,60,N,rule,10.48342541436464,10,{},feasible rounding
+low,106,low-106,75,E,rule,17.00027624309392,20,{},feasible rounding
+low,106,low-106,100,S,rule,20.900276243093924,20,{},feasible rounding
+low,106,low-106,125,W,rule,15.766942909760589,20,{},feasible rounding
+low,106,low-106,150,N,rule,20.783793738489873,20,{},feasible rounding
+low,106,low-106,175,E,rule,17.817034990791896,20,{},feasible rounding
+low,106,low-106,200,S,rule,32.31740331491713,30,{},feasible rounding
+low,106,low-106,235,W,rule,25.367034990791897,30,{},feasible rounding
+low,106,low-106,270,N,rule,26.667219152854514,30,{},feasible rounding
+low,106,low-106,305,E,rule,26.283701657458565,30,{},feasible rounding
+low,106,low-106,340,S,rule,24.367127071823205,20,{},feasible rounding
+low,106,low-106,365,W,rule,18.016850828729282,20,{},feasible rounding
+low,106,low-106,390,N,rule,14.450184162062616,10,{},feasible rounding
+low,106,low-106,405,E,rule,12.866850828729282,10,{},feasible rounding
+low,106,low-106,420,S,rule,26.633977900552487,30,{},feasible rounding
+low,106,low-106,455,W,rule,18.516850828729282,20,{},feasible rounding
+low,107,low-107,0,N,rule,10,10,{},
+low,107,low-107,15,E,rule,10,10,{},
+low,107,low-107,30,S,rule,10.48342541436464,10,{},feasible rounding
+low,107,low-107,45,W,rule,15.766850828729282,20,{},feasible rounding
+low,107,low-107,70,N,rule,17.66694290976059,20,{},feasible rounding
+low,107,low-107,95,E,rule,10.48342541436464,10,{},feasible rounding
+low,107,low-107,110,S,rule,20.983609576427256,20,{},feasible rounding
+low,107,low-107,135,W,rule,15.933517495395948,20,{},feasible rounding
+low,107,low-107,160,N,rule,22.483609576427256,20,{},feasible rounding
+low,107,low-107,185,E,rule,23.367034990791897,20,{},feasible rounding
+low,107,low-107,210,S,rule,19.166942909760593,20,{},feasible rounding
+low,107,low-107,235,W,rule,19.083609576427257,20,{},feasible rounding
+low,107,low-107,260,N,rule,25.35046040515654,30,{},feasible rounding
+low,107,low-107,295,E,rule,18.18351749539595,20,{},feasible rounding
+low,107,low-107,320,S,rule,33.734069981583794,30,{},feasible rounding
+low,107,low-107,355,W,rule,17.833609576427257,20,{},feasible rounding
+low,107,low-107,380,N,rule,25.867034990791893,30,{},feasible rounding
+low,107,low-107,415,E,rule,15.116850828729282,20,{},feasible rounding
+low,107,low-107,440,S,rule,24.667127071823206,20,{},feasible rounding
+low,107,low-107,465,W,rule,23.167219152854514,20,{},feasible rounding
+low,108,low-108,0,N,rule,10,10,{},
+low,108,low-108,15,E,rule,10,10,{},
+low,108,low-108,30,S,rule,10,10,{},
+low,108,low-108,45,W,rule,13.216758747697975,10,{},feasible rounding
+low,108,low-108,60,N,rule,18.900276243093924,20,{},feasible rounding
+low,108,low-108,85,E,rule,10.48342541436464,10,{},feasible rounding
+low,108,low-108,100,S,rule,16.766850828729282,20,{},feasible rounding
+low,108,low-108,125,W,rule,22.450368324125233,20,{},feasible rounding
+low,108,low-108,150,N,rule,14.883425414364641,10,{},feasible rounding
+low,108,low-108,165,E,rule,17.950184162062616,20,{},feasible rounding
+low,108,low-108,190,S,rule,16.88342541436464,20,{},feasible rounding
+low,108,low-108,215,W,rule,17.41694290976059,20,{},feasible rounding
+low,108,low-108,240,N,rule,12.300092081031307,10,{},feasible rounding
+low,108,low-108,255,E,rule,24.500552486187843,20,{},feasible rounding
+low,108,low-108,280,S,rule,18.666942909760593,20,{},feasible rounding
+low,108,low-108,305,W,rule,10,10,{},
+low,108,low-108,320,N,rule,18.266850828729282,20,{},feasible rounding
+low,108,low-108,345,E,rule,28.617311233885818,30,{},feasible rounding
+low,108,low-108,380,S,rule,23.033793738489873,20,{},feasible rounding
+low,108,low-108,405,W,rule,23.683793738489875,20,{},feasible rounding
+low,108,low-108,430,N,rule,17.63342541436464,20,{},feasible rounding
+low,108,low-108,455,E,rule,22.433885819521176,20,{},feasible rounding
+moderate,101,moderate-101,0,N,rule,10,10,{},
+moderate,101,moderate-101,15,E,rule,10.48342541436464,10,{},feasible rounding
+moderate,101,moderate-101,30,S,rule,10.48342541436464,10,{},feasible rounding
+moderate,101,moderate-101,45,W,rule,17.00027624309392,20,{},feasible rounding
+moderate,101,moderate-101,70,N,rule,30.017771639042355,30,{},feasible rounding
+moderate,101,moderate-101,105,E,rule,29.034069981583798,30,{},feasible rounding
+moderate,101,moderate-101,140,S,rule,35.91767955801105,40,{},feasible rounding
+moderate,101,moderate-101,185,W,rule,37.16786372007366,40,{},feasible rounding
+moderate,101,moderate-101,230,N,rule,52.03508287292817,50,{},feasible rounding
+moderate,101,moderate-101,285,E,rule,57.768232044198896,40,{},feasible rounding
+moderate,101,moderate-101,330,S,rule,60,40,{},feasible rounding
+moderate,101,moderate-101,375,W,rule,51.584806629834254,50,{},feasible rounding
+moderate,101,moderate-101,430,N,rule,50.83480662983425,40,{},feasible rounding
+moderate,101,moderate-101,475,E,rule,52.001381215469614,40,{},feasible rounding
+moderate,102,moderate-102,0,N,rule,10,10,{},
+moderate,102,moderate-102,15,E,rule,10,10,{},
+moderate,102,moderate-102,30,S,rule,16.00027624309392,20,{},feasible rounding
+moderate,102,moderate-102,55,W,rule,19.450460405156537,20,{},feasible rounding
+moderate,102,moderate-102,80,N,rule,34.18425414364641,30,{},feasible rounding
+moderate,102,moderate-102,115,E,rule,28.783977900552486,30,{},feasible rounding
+moderate,102,moderate-102,150,S,rule,48.50147329650091,50,{},feasible rounding
+moderate,102,moderate-102,205,W,rule,41.250920810313076,40,{},feasible rounding
+moderate,102,moderate-102,250,N,rule,39.001104972375686,40,{},feasible rounding
+moderate,102,moderate-102,295,E,rule,49.45138121546961,50,{},feasible rounding
+moderate,102,moderate-102,350,S,rule,60,40,{},feasible rounding
+moderate,102,moderate-102,395,W,rule,50.684806629834256,40,{},feasible rounding
+moderate,102,moderate-102,440,N,rule,46.834530386740326,50,{},feasible rounding
+moderate,103,moderate-103,0,N,rule,10,10,{},
+moderate,103,moderate-103,15,E,rule,12.883425414364641,10,{},feasible rounding
+moderate,103,moderate-103,30,S,rule,16.067034990791896,20,{},feasible rounding
+moderate,103,moderate-103,55,W,rule,19.100552486187844,20,{},feasible rounding
+moderate,103,moderate-103,80,N,rule,29.434438305709023,30,{},feasible rounding
+moderate,103,moderate-103,115,E,rule,42.66786372007366,40,{},feasible rounding
+moderate,103,moderate-103,160,S,rule,51.40147329650092,50,{},feasible rounding
+moderate,103,moderate-103,215,W,rule,32.23388581952118,30,{},feasible rounding
+moderate,103,moderate-103,250,N,rule,52.9682320441989,50,{},feasible rounding
+moderate,103,moderate-103,305,E,rule,37.55082872928177,40,{},feasible rounding
+moderate,103,moderate-103,350,S,rule,60,40,{},feasible rounding
+moderate,103,moderate-103,395,W,rule,58.735082872928174,50,{},feasible rounding
+moderate,103,moderate-103,450,N,rule,54.61823204419889,40,{},feasible rounding
+moderate,104,moderate-104,0,N,rule,10,10,{},
+moderate,104,moderate-104,15,E,rule,10,10,{},
+moderate,104,moderate-104,30,S,rule,13.366850828729282,10,{},feasible rounding
+moderate,104,moderate-104,45,W,rule,14.350276243093923,10,{},feasible rounding
+moderate,104,moderate-104,60,N,rule,17.01731123388582,20,{},feasible rounding
+moderate,104,moderate-104,85,E,rule,27.9341620626151,30,{},feasible rounding
+moderate,104,moderate-104,120,S,rule,32.15082872928177,30,{},feasible rounding
+moderate,104,moderate-104,155,W,rule,44.40128913443831,40,{},feasible rounding
+moderate,104,moderate-104,200,N,rule,47.03480662983425,50,{},feasible rounding
+moderate,104,moderate-104,255,E,rule,48.4682320441989,40,{},feasible rounding
+moderate,104,moderate-104,300,S,rule,54.13480662983425,40,{},feasible rounding
+moderate,104,moderate-104,345,W,rule,60,50,{},feasible rounding
+moderate,104,moderate-104,400,N,rule,54.61823204419889,40,{},feasible rounding
+moderate,104,moderate-104,445,E,rule,42.80110497237569,40,{},feasible rounding
+moderate,105,moderate-105,0,N,rule,10,10,{},
+moderate,105,moderate-105,15,E,rule,13.366850828729282,10,{},feasible rounding
+moderate,105,moderate-105,30,S,rule,13.266942909760589,10,{},feasible rounding
+moderate,105,moderate-105,45,W,rule,19.18388581952118,20,{},feasible rounding
+moderate,105,moderate-105,70,N,rule,22.417127071823206,20,{},feasible rounding
+moderate,105,moderate-105,95,E,rule,32.31740331491713,30,{},feasible rounding
+moderate,105,moderate-105,130,S,rule,43.06804788213628,40,{},feasible rounding
+moderate,105,moderate-105,175,W,rule,43.01786372007366,40,{},feasible rounding
+moderate,105,moderate-105,220,N,rule,43.85119705340699,40,{},feasible rounding
+moderate,105,moderate-105,265,E,rule,34.933977900552485,30,{},feasible rounding
+moderate,105,moderate-105,300,S,rule,55.585082872928176,60,{},feasible rounding
+moderate,105,moderate-105,365,W,rule,58.88508287292818,40,{},feasible rounding
+moderate,105,moderate-105,410,N,rule,60,30,{},feasible rounding
+moderate,105,moderate-105,445,E,rule,55.10165745856354,60,{},feasible rounding
+moderate,106,moderate-106,0,N,rule,10,10,{},
+moderate,106,moderate-106,15,E,rule,12.883425414364641,10,{},feasible rounding
+moderate,106,moderate-106,30,S,rule,12.216758747697975,10,{},feasible rounding
+moderate,106,moderate-106,45,W,rule,14.817127071823204,10,{},feasible rounding
+moderate,106,moderate-106,60,N,rule,18.167403314917127,20,{},feasible rounding
+moderate,106,moderate-106,85,E,rule,25.000460405156538,30,{},feasible rounding
+moderate,106,moderate-106,120,S,rule,26.533977900552486,30,{},feasible rounding
+moderate,106,moderate-106,155,W,rule,39.56767955801105,40,{},feasible rounding
+moderate,106,moderate-106,200,N,rule,52.2183241252302,50,{},feasible rounding
+moderate,106,moderate-106,255,E,rule,45.468047882136275,40,{},feasible rounding
+moderate,106,moderate-106,300,S,rule,43.534438305709024,40,{},feasible rounding
+moderate,106,moderate-106,345,W,rule,60,50,{},feasible rounding
+moderate,106,moderate-106,400,N,rule,51.36795580110497,40,{},feasible rounding
+moderate,106,moderate-106,445,E,rule,42.30110497237569,40,{},feasible rounding
+moderate,107,moderate-107,0,N,rule,10,10,{},
+moderate,107,moderate-107,15,E,rule,10,10,{},
+moderate,107,moderate-107,30,S,rule,13.850276243093923,10,{},feasible rounding
+moderate,107,moderate-107,45,W,rule,18.55036832412523,20,{},feasible rounding
+moderate,107,moderate-107,70,N,rule,21.66731123388582,20,{},feasible rounding
+moderate,107,moderate-107,95,E,rule,27.86731123388582,30,{},feasible rounding
+moderate,107,moderate-107,130,S,rule,44.31786372007367,40,{},feasible rounding
+moderate,107,moderate-107,175,W,rule,42.35119705340699,40,{},feasible rounding
+moderate,107,moderate-107,220,N,rule,44.75128913443831,40,{},feasible rounding
+moderate,107,moderate-107,265,E,rule,48.70138121546961,50,{},feasible rounding
+moderate,107,moderate-107,320,S,rule,40.16767955801105,40,{},feasible rounding
+moderate,107,moderate-107,365,W,rule,46.834530386740326,40,{},feasible rounding
+moderate,107,moderate-107,410,N,rule,58.40165745856354,50,{},feasible rounding
+moderate,107,moderate-107,465,E,rule,60,40,{},feasible rounding
+moderate,108,moderate-108,0,N,rule,10,10,{},
+moderate,108,moderate-108,15,E,rule,13.850276243093923,10,{},feasible rounding
+moderate,108,moderate-108,30,S,rule,13.850276243093923,10,{},feasible rounding
+moderate,108,moderate-108,45,W,rule,26.5841620626151,30,{},feasible rounding
+moderate,108,moderate-108,80,N,rule,23.35046040515654,20,{},feasible rounding
+moderate,108,moderate-108,105,E,rule,31.017403314917125,30,{},feasible rounding
+moderate,108,moderate-108,140,S,rule,56.81841620626152,60,{},feasible rounding
+moderate,108,moderate-108,205,W,rule,44.91795580110497,40,{},feasible rounding
+moderate,108,moderate-108,250,N,rule,46.56795580110497,30,{},feasible rounding
+moderate,108,moderate-108,285,E,rule,58.40165745856354,60,{},feasible rounding
+moderate,108,moderate-108,350,S,rule,44.43453038674033,40,{},feasible rounding
+moderate,108,moderate-108,395,W,rule,60,30,{},feasible rounding
+moderate,108,moderate-108,430,N,rule,33.283977900552486,30,{},feasible rounding
+moderate,108,moderate-108,465,E,rule,39.50101289134439,40,{},feasible rounding
+heavy,101,heavy-101,0,N,rule,10,10,{},
+heavy,101,heavy-101,15,E,rule,16.733701657458564,20,{},feasible rounding
+heavy,101,heavy-101,40,S,rule,26.467771639042358,30,{},feasible rounding
+heavy,101,heavy-101,75,W,rule,43.10156537753224,40,{},feasible rounding
+heavy,101,heavy-101,120,N,rule,60,60,{},
+heavy,101,heavy-101,185,E,rule,60,30,{},feasible rounding
+heavy,101,heavy-101,220,S,rule,60,40,{},feasible rounding
+heavy,101,heavy-101,265,W,rule,60,60,{},
+heavy,101,heavy-101,330,N,rule,60,30,{},feasible rounding
+heavy,101,heavy-101,365,E,rule,60,40,{},feasible rounding
+heavy,101,heavy-101,410,S,rule,60,60,{},
+heavy,101,heavy-101,475,W,rule,60,30,{},feasible rounding
+heavy,102,heavy-102,0,N,rule,10,10,{},
+heavy,102,heavy-102,15,E,rule,11.450276243093922,10,{},feasible rounding
+heavy,102,heavy-102,30,S,rule,16.567034990791896,20,{},feasible rounding
+heavy,102,heavy-102,55,W,rule,40.051749539594844,40,{},feasible rounding
+heavy,102,heavy-102,100,N,rule,52.18499079189687,50,{},feasible rounding
+heavy,102,heavy-102,155,E,rule,60,40,{},feasible rounding
+heavy,102,heavy-102,200,S,rule,60,40,{},feasible rounding
+heavy,102,heavy-102,245,W,rule,60,50,{},feasible rounding
+heavy,102,heavy-102,300,N,rule,60,40,{},feasible rounding
+heavy,102,heavy-102,345,E,rule,60,40,{},feasible rounding
+heavy,102,heavy-102,390,S,rule,60,50,{},feasible rounding
+heavy,102,heavy-102,445,W,rule,60,40,{},feasible rounding
+heavy,103,heavy-103,0,N,rule,10,10,{},
+heavy,103,heavy-103,15,E,rule,17.217127071823207,20,{},feasible rounding
+heavy,103,heavy-103,40,S,rule,16.067034990791896,20,{},feasible rounding
+heavy,103,heavy-103,65,W,rule,24.700828729281767,20,{},feasible rounding
+heavy,103,heavy-103,90,N,rule,60,60,{},
+heavy,103,heavy-103,155,E,rule,60,50,{},feasible rounding
+heavy,103,heavy-103,210,S,rule,60,20,{},feasible rounding
+heavy,103,heavy-103,235,W,rule,60,60,{},
+heavy,103,heavy-103,300,N,rule,60,50,{},feasible rounding
+heavy,103,heavy-103,355,E,rule,60,20,{},feasible rounding
+heavy,103,heavy-103,380,S,rule,60,60,{},
+heavy,103,heavy-103,445,W,rule,60,50,{},feasible rounding
+heavy,104,heavy-104,0,N,rule,10,10,{},
+heavy,104,heavy-104,15,E,rule,10.966850828729282,10,{},feasible rounding
+heavy,104,heavy-104,30,S,rule,12.417127071823204,10,{},feasible rounding
+heavy,104,heavy-104,45,W,rule,26.03434622467772,30,{},feasible rounding
+heavy,104,heavy-104,80,N,rule,39.1183241252302,40,{},feasible rounding
+heavy,104,heavy-104,125,E,rule,60,60,{},
+heavy,104,heavy-104,190,S,rule,60,30,{},feasible rounding
+heavy,104,heavy-104,225,W,rule,60,40,{},feasible rounding
+heavy,104,heavy-104,270,N,rule,60,60,{},
+heavy,104,heavy-104,335,E,rule,60,30,{},feasible rounding
+heavy,104,heavy-104,370,S,rule,60,40,{},feasible rounding
+heavy,104,heavy-104,415,W,rule,60,60,{},
+heavy,105,heavy-105,0,N,rule,10,10,{},
+heavy,105,heavy-105,15,E,rule,10.966850828729282,10,{},feasible rounding
+heavy,105,heavy-105,30,S,rule,18.20110497237569,20,{},feasible rounding
+heavy,105,heavy-105,55,W,rule,32.23453038674033,30,{},feasible rounding
+heavy,105,heavy-105,90,N,rule,44.85147329650091,40,{},feasible rounding
+heavy,105,heavy-105,135,E,rule,60,60,{},
+heavy,105,heavy-105,200,S,rule,60,30,{},feasible rounding
+heavy,105,heavy-105,235,W,rule,60,40,{},feasible rounding
+heavy,105,heavy-105,280,N,rule,60,60,{},
+heavy,105,heavy-105,345,E,rule,60,30,{},feasible rounding
+heavy,105,heavy-105,380,S,rule,60,40,{},feasible rounding
+heavy,105,heavy-105,425,W,rule,60,60,{},
+heavy,106,heavy-106,0,N,rule,10,10,{},
+heavy,106,heavy-106,15,E,rule,16.733701657458564,20,{},feasible rounding
+heavy,106,heavy-106,40,S,rule,12.417127071823204,10,{},feasible rounding
+heavy,106,heavy-106,55,W,rule,36.617863720073665,40,{},feasible rounding
+heavy,106,heavy-106,100,N,rule,56.23545119705341,60,{},feasible rounding
+heavy,106,heavy-106,165,E,rule,60,30,{},feasible rounding
+heavy,106,heavy-106,200,S,rule,60,40,{},feasible rounding
+heavy,106,heavy-106,245,W,rule,60,60,{},
+heavy,106,heavy-106,310,N,rule,60,30,{},feasible rounding
+heavy,106,heavy-106,345,E,rule,60,40,{},feasible rounding
+heavy,106,heavy-106,390,S,rule,60,60,{},
+heavy,106,heavy-106,455,W,rule,60,30,{},feasible rounding
+heavy,107,heavy-107,0,N,rule,10,10,{},
+heavy,107,heavy-107,15,E,rule,16.733701657458564,20,{},feasible rounding
+heavy,107,heavy-107,40,S,rule,25.333977900552487,30,{},feasible rounding
+heavy,107,heavy-107,75,W,rule,42.03480662983425,40,{},feasible rounding
+heavy,107,heavy-107,120,N,rule,60,60,{},
+heavy,107,heavy-107,185,E,rule,60,30,{},feasible rounding
+heavy,107,heavy-107,220,S,rule,60,40,{},feasible rounding
+heavy,107,heavy-107,265,W,rule,60,60,{},
+heavy,107,heavy-107,330,N,rule,60,30,{},feasible rounding
+heavy,107,heavy-107,365,E,rule,60,40,{},feasible rounding
+heavy,107,heavy-107,410,S,rule,60,60,{},
+heavy,107,heavy-107,475,W,rule,60,30,{},feasible rounding
+heavy,108,heavy-108,0,N,rule,10,10,{},
+heavy,108,heavy-108,15,E,rule,12.883425414364641,10,{},feasible rounding
+heavy,108,heavy-108,30,S,rule,14.63388581952118,10,{},feasible rounding
+heavy,108,heavy-108,45,W,rule,29.15082872928177,30,{},feasible rounding
+heavy,108,heavy-108,80,N,rule,31.967495395948436,30,{},feasible rounding
+heavy,108,heavy-108,115,E,rule,36.484530386740325,40,{},feasible rounding
+heavy,108,heavy-108,160,S,rule,60,60,{},
+heavy,108,heavy-108,225,W,rule,60,30,{},feasible rounding
+heavy,108,heavy-108,260,N,rule,60,40,{},feasible rounding
+heavy,108,heavy-108,305,E,rule,60,60,{},
+heavy,108,heavy-108,370,S,rule,60,30,{},feasible rounding
+heavy,108,heavy-108,405,W,rule,60,40,{},feasible rounding
+heavy,108,heavy-108,450,N,rule,60,60,{},
+morning,101,morning-101,0,N,rule,10,10,{},
+morning,101,morning-101,15,E,rule,12.883425414364641,10,{},feasible rounding
+morning,101,morning-101,30,S,rule,14.333701657458564,10,{},feasible rounding
+morning,101,morning-101,45,W,rule,21.900644567219153,20,{},feasible rounding
+morning,101,morning-101,70,N,rule,35.95119705340699,40,{},feasible rounding
+morning,101,morning-101,115,E,rule,36.66767955801105,40,{},feasible rounding
+morning,101,morning-101,160,S,rule,60,50,{},feasible rounding
+morning,101,morning-101,215,W,rule,47.05138121546961,40,{},feasible rounding
+morning,101,morning-101,260,N,rule,60,40,{},feasible rounding
+morning,101,morning-101,305,E,rule,56.068508287292815,50,{},feasible rounding
+morning,101,morning-101,360,S,rule,60,40,{},feasible rounding
+morning,101,morning-101,405,W,rule,60,40,{},feasible rounding
+morning,101,morning-101,450,N,rule,60,50,{},feasible rounding
+morning,102,morning-102,0,N,rule,10,10,{},
+morning,102,morning-102,15,E,rule,10.48342541436464,10,{},feasible rounding
+morning,102,morning-102,30,S,rule,13.850276243093923,10,{},feasible rounding
+morning,102,morning-102,45,W,rule,18.633701657458563,20,{},feasible rounding
+morning,102,morning-102,70,N,rule,30.900736648250458,30,{},feasible rounding
+morning,102,morning-102,105,E,rule,20.40027624309392,20,{},feasible rounding
+morning,102,morning-102,130,S,rule,53.451841620626155,50,{},feasible rounding
+morning,102,morning-102,185,W,rule,36.85092081031308,40,{},feasible rounding
+morning,102,morning-102,230,N,rule,60,40,{},feasible rounding
+morning,102,morning-102,275,E,rule,60,50,{},feasible rounding
+morning,102,morning-102,330,S,rule,60,40,{},feasible rounding
+morning,102,morning-102,375,W,rule,60,40,{},feasible rounding
+morning,102,morning-102,420,N,rule,60,50,{},feasible rounding
+morning,102,morning-102,475,E,rule,60,40,{},feasible rounding
+morning,103,morning-103,0,N,rule,10,10,{},
+morning,103,morning-103,15,E,rule,10.48342541436464,10,{},feasible rounding
+morning,103,morning-103,30,S,rule,11.450276243093922,10,{},feasible rounding
+morning,103,morning-103,45,W,rule,12.883425414364641,10,{},feasible rounding
+morning,103,morning-103,60,N,rule,27.56758747697974,30,{},feasible rounding
+morning,103,morning-103,95,E,rule,38.20119705340699,40,{},feasible rounding
+morning,103,morning-103,140,S,rule,51.235359116022096,50,{},feasible rounding
+morning,103,morning-103,195,W,rule,56.818508287292815,40,{},feasible rounding
+morning,103,morning-103,240,N,rule,60,40,{},feasible rounding
+morning,103,morning-103,285,E,rule,48.70138121546961,50,{},feasible rounding
+morning,103,morning-103,340,S,rule,60,40,{},feasible rounding
+morning,103,morning-103,385,W,rule,60,40,{},feasible rounding
+morning,103,morning-103,430,N,rule,60,50,{},feasible rounding
+morning,104,morning-104,0,N,rule,10,10,{},
+morning,104,morning-104,15,E,rule,10.48342541436464,10,{},feasible rounding
+morning,104,morning-104,30,S,rule,14.817127071823204,10,{},feasible rounding
+morning,104,morning-104,45,W,rule,16.483701657458564,20,{},feasible rounding
+morning,104,morning-104,70,N,rule,31.10082872928177,30,{},feasible rounding
+morning,104,morning-104,105,E,rule,33.38425414364641,30,{},feasible rounding
+morning,104,morning-104,140,S,rule,52.485359116022096,50,{},feasible rounding
+morning,104,morning-104,195,W,rule,59.13508287292817,50,{},feasible rounding
+morning,104,morning-104,250,N,rule,60,30,{},feasible rounding
+morning,104,morning-104,285,E,rule,60,50,{},feasible rounding
+morning,104,morning-104,340,S,rule,60,50,{},feasible rounding
+morning,104,morning-104,395,W,rule,50.35138121546961,30,{},feasible rounding
+morning,104,morning-104,430,N,rule,60,50,{},feasible rounding
+morning,105,morning-105,0,N,rule,10,10,{},
+morning,105,morning-105,15,E,rule,10.966850828729282,10,{},feasible rounding
+morning,105,morning-105,30,S,rule,16.55046040515654,20,{},feasible rounding
+morning,105,morning-105,55,W,rule,11.450276243093922,10,{},feasible rounding
+morning,105,morning-105,70,N,rule,29.4841620626151,30,{},feasible rounding
+morning,105,morning-105,105,E,rule,46.53471454880295,50,{},feasible rounding
+morning,105,morning-105,160,S,rule,60,50,{},feasible rounding
+morning,105,morning-105,215,W,rule,52.9682320441989,30,{},feasible rounding
+morning,105,morning-105,250,N,rule,60,50,{},feasible rounding
+morning,105,morning-105,305,E,rule,60,50,{},feasible rounding
+morning,105,morning-105,360,S,rule,60,30,{},feasible rounding
+morning,105,morning-105,395,W,rule,57.71850828729281,50,{},feasible rounding
+morning,105,morning-105,450,N,rule,60,50,{},feasible rounding
+morning,106,morning-106,0,N,rule,10,10,{},
+morning,106,morning-106,15,E,rule,15.766850828729282,20,{},feasible rounding
+morning,106,morning-106,40,S,rule,18.433977900552485,20,{},feasible rounding
+morning,106,morning-106,65,W,rule,19.183977900552488,20,{},feasible rounding
+morning,106,morning-106,90,N,rule,45.3183241252302,50,{},feasible rounding
+morning,106,morning-106,145,E,rule,53.101749539594834,50,{},feasible rounding
+morning,106,morning-106,200,S,rule,60,30,{},feasible rounding
+morning,106,morning-106,235,W,rule,40.91767955801105,40,{},feasible rounding
+morning,106,morning-106,280,N,rule,60,60,{},
+morning,106,morning-106,345,E,rule,60,30,{},feasible rounding
+morning,106,morning-106,380,S,rule,60,40,{},feasible rounding
+morning,106,morning-106,425,W,rule,60,60,{},
+morning,107,morning-107,0,N,rule,10,10,{},
+morning,107,morning-107,15,E,rule,10,10,{},
+morning,107,morning-107,30,S,rule,14.333701657458564,10,{},feasible rounding
+morning,107,morning-107,45,W,rule,16.50027624309392,20,{},feasible rounding
+morning,107,morning-107,70,N,rule,27.667403314917124,30,{},feasible rounding
+morning,107,morning-107,105,E,rule,25.550644567219155,30,{},feasible rounding
+morning,107,morning-107,140,S,rule,60,60,{},
+morning,107,morning-107,205,W,rule,50.10138121546961,40,{},feasible rounding
+morning,107,morning-107,250,N,rule,60,30,{},feasible rounding
+morning,107,morning-107,285,E,rule,60,60,{},
+morning,107,morning-107,350,S,rule,60,40,{},feasible rounding
+morning,107,morning-107,395,W,rule,60,30,{},feasible rounding
+morning,107,morning-107,430,N,rule,60,60,{},
+morning,108,morning-108,0,N,rule,10,10,{},
+morning,108,morning-108,15,E,rule,10.966850828729282,10,{},feasible rounding
+morning,108,morning-108,30,S,rule,13.850276243093923,10,{},feasible rounding
+morning,108,morning-108,45,W,rule,10.966850828729282,10,{},feasible rounding
+morning,108,morning-108,60,N,rule,31.351012891344382,30,{},feasible rounding
+morning,108,morning-108,95,E,rule,45.668232044198895,50,{},feasible rounding
+morning,108,morning-108,150,S,rule,60,50,{},feasible rounding
+morning,108,morning-108,205,W,rule,58.25165745856354,30,{},feasible rounding
+morning,108,morning-108,240,N,rule,60,50,{},feasible rounding
+morning,108,morning-108,295,E,rule,60,50,{},feasible rounding
+morning,108,morning-108,350,S,rule,60,30,{},feasible rounding
+morning,108,morning-108,385,W,rule,60,50,{},feasible rounding
+morning,108,morning-108,440,N,rule,60,50,{},feasible rounding
+evening,101,evening-101,0,N,rule,10,10,{},
+evening,101,evening-101,15,E,rule,11.450276243093922,10,{},feasible rounding
+evening,101,evening-101,30,S,rule,10.48342541436464,10,{},feasible rounding
+evening,101,evening-101,45,W,rule,21.467403314917128,20,{},feasible rounding
+evening,101,evening-101,70,N,rule,26.000920810313076,30,{},feasible rounding
+evening,101,evening-101,105,E,rule,51.501841620626145,50,{},feasible rounding
+evening,101,evening-101,160,S,rule,50.16813996316758,50,{},feasible rounding
+evening,101,evening-101,215,W,rule,60,30,{},feasible rounding
+evening,101,evening-101,250,N,rule,58.88508287292818,50,{},feasible rounding
+evening,101,evening-101,305,E,rule,60,50,{},feasible rounding
+evening,101,evening-101,360,S,rule,60,30,{},feasible rounding
+evening,101,evening-101,395,W,rule,60,50,{},feasible rounding
+evening,101,evening-101,450,N,rule,56.53480662983425,50,{},feasible rounding
+evening,102,evening-102,0,N,rule,10,10,{},
+evening,102,evening-102,15,E,rule,10.966850828729282,10,{},feasible rounding
+evening,102,evening-102,30,S,rule,16.55046040515654,20,{},feasible rounding
+evening,102,evening-102,55,W,rule,18.183977900552485,20,{},feasible rounding
+evening,102,evening-102,80,N,rule,23.900644567219157,20,{},feasible rounding
+evening,102,evening-102,105,E,rule,49.18517495395948,50,{},feasible rounding
+evening,102,evening-102,160,S,rule,43.90128913443831,40,{},feasible rounding
+evening,102,evening-102,205,W,rule,60,40,{},feasible rounding
+evening,102,evening-102,250,N,rule,56.751657458563535,50,{},feasible rounding
+evening,102,evening-102,305,E,rule,60,40,{},feasible rounding
+evening,102,evening-102,350,S,rule,60,40,{},feasible rounding
+evening,102,evening-102,395,W,rule,60,50,{},feasible rounding
+evening,102,evening-102,450,N,rule,44.43453038674033,40,{},feasible rounding
+evening,103,evening-103,0,N,rule,10,10,{},
+evening,103,evening-103,15,E,rule,13.366850828729282,10,{},feasible rounding
+evening,103,evening-103,30,S,rule,13.383977900552486,10,{},feasible rounding
+evening,103,evening-103,45,W,rule,29.001289134438306,30,{},feasible rounding
+evening,103,evening-103,80,N,rule,22.667219152854514,20,{},feasible rounding
+evening,103,evening-103,105,E,rule,50.93508287292817,50,{},feasible rounding
+evening,103,evening-103,160,S,rule,52.7182320441989,50,{},feasible rounding
+evening,103,evening-103,215,W,rule,60,30,{},feasible rounding
+evening,103,evening-103,250,N,rule,60,50,{},feasible rounding
+evening,103,evening-103,305,E,rule,60,50,{},feasible rounding
+evening,103,evening-103,360,S,rule,60,30,{},feasible rounding
+evening,103,evening-103,395,W,rule,60,50,{},feasible rounding
+evening,103,evening-103,450,N,rule,54.13480662983425,50,{},feasible rounding
+evening,104,evening-104,0,N,rule,10,10,{},
+evening,104,evening-104,15,E,rule,14.333701657458564,10,{},feasible rounding
+evening,104,evening-104,30,S,rule,11.450276243093922,10,{},feasible rounding
+evening,104,evening-104,45,W,rule,11.450276243093922,10,{},feasible rounding
+evening,104,evening-104,60,N,rule,15.66694290976059,20,{},feasible rounding
+evening,104,evening-104,85,E,rule,41.468047882136275,40,{},feasible rounding
+evening,104,evening-104,130,S,rule,40.701197053407,40,{},feasible rounding
+evening,104,evening-104,175,W,rule,60,50,{},feasible rounding
+evening,104,evening-104,230,N,rule,60,40,{},feasible rounding
+evening,104,evening-104,275,E,rule,60,40,{},feasible rounding
+evening,104,evening-104,320,S,rule,60,50,{},feasible rounding
+evening,104,evening-104,375,W,rule,60,40,{},feasible rounding
+evening,104,evening-104,420,N,rule,60,40,{},feasible rounding
+evening,104,evening-104,465,E,rule,60,50,{},feasible rounding
+evening,105,evening-105,0,N,rule,10,10,{},
+evening,105,evening-105,15,E,rule,13.366850828729282,10,{},feasible rounding
+evening,105,evening-105,30,S,rule,14.817127071823204,10,{},feasible rounding
+evening,105,evening-105,45,W,rule,24.084069981583795,20,{},feasible rounding
+evening,105,evening-105,70,N,rule,19.05036832412523,20,{},feasible rounding
+evening,105,evening-105,95,E,rule,48.335082872928176,50,{},feasible rounding
+evening,105,evening-105,150,S,rule,42.43462246777164,40,{},feasible rounding
+evening,105,evening-105,195,W,rule,60,40,{},feasible rounding
+evening,105,evening-105,240,N,rule,60,50,{},feasible rounding
+evening,105,evening-105,295,E,rule,60,40,{},feasible rounding
+evening,105,evening-105,340,S,rule,60,40,{},feasible rounding
+evening,105,evening-105,385,W,rule,60,50,{},feasible rounding
+evening,105,evening-105,440,N,rule,60,40,{},feasible rounding
+evening,106,evening-106,0,N,rule,10,10,{},
+evening,106,evening-106,15,E,rule,10.48342541436464,10,{},feasible rounding
+evening,106,evening-106,30,S,rule,12.883425414364641,10,{},feasible rounding
+evening,106,evening-106,45,W,rule,18.167403314917127,20,{},feasible rounding
+evening,106,evening-106,70,N,rule,28.067587476979742,30,{},feasible rounding
+evening,106,evening-106,105,E,rule,58.40202578268877,60,{},feasible rounding
+evening,106,evening-106,170,S,rule,43.701197053407,40,{},feasible rounding
+evening,106,evening-106,215,W,rule,60,30,{},feasible rounding
+evening,106,evening-106,250,N,rule,60,60,{},
+evening,106,evening-106,315,E,rule,60,40,{},feasible rounding
+evening,106,evening-106,360,S,rule,60,30,{},feasible rounding
+evening,106,evening-106,395,W,rule,60,60,{},
+evening,106,evening-106,460,N,rule,58.88508287292818,40,{},feasible rounding
+evening,107,evening-107,0,N,rule,10,10,{},
+evening,107,evening-107,15,E,rule,16.25027624309392,20,{},feasible rounding
+evening,107,evening-107,40,S,rule,10,10,{},
+evening,107,evening-107,55,W,rule,23.784162062615103,20,{},feasible rounding
+evening,107,evening-107,80,N,rule,20.750644567219155,20,{},feasible rounding
+evening,107,evening-107,105,E,rule,43.05138121546961,40,{},feasible rounding
+evening,107,evening-107,150,S,rule,26.000552486187846,30,{},feasible rounding
+evening,107,evening-107,185,W,rule,60,60,{},
+evening,107,evening-107,250,N,rule,47.80138121546961,40,{},feasible rounding
+evening,107,evening-107,295,E,rule,60,30,{},feasible rounding
+evening,107,evening-107,330,S,rule,60,60,{},
+evening,107,evening-107,395,W,rule,60,40,{},feasible rounding
+evening,107,evening-107,440,N,rule,59.151657458563534,30,{},feasible rounding
+evening,107,evening-107,475,E,rule,60,60,{},
+evening,108,evening-108,0,N,rule,10,10,{},
+evening,108,evening-108,15,E,rule,16.733701657458564,20,{},feasible rounding
+evening,108,evening-108,40,S,rule,18.600552486187844,20,{},feasible rounding
+evening,108,evening-108,65,W,rule,27.93453038674033,30,{},feasible rounding
+evening,108,evening-108,100,N,rule,29.767311233885817,30,{},feasible rounding
+evening,108,evening-108,135,E,rule,46.484530386740325,50,{},feasible rounding
+evening,108,evening-108,190,S,rule,59.16869244935544,50,{},feasible rounding
+evening,108,evening-108,245,W,rule,60,30,{},feasible rounding
+evening,108,evening-108,280,N,rule,60,50,{},feasible rounding
+evening,108,evening-108,335,E,rule,60,50,{},feasible rounding
+evening,108,evening-108,390,S,rule,60,30,{},feasible rounding
+evening,108,evening-108,425,W,rule,60,50,{},feasible rounding
+ns,101,ns-101,0,N,rule,10,10,{},
+ns,101,ns-101,15,E,rule,12.883425414364641,10,{},feasible rounding
+ns,101,ns-101,30,S,rule,13.350276243093923,10,{},feasible rounding
+ns,101,ns-101,45,W,rule,15.600184162062616,20,{},feasible rounding
+ns,101,ns-101,70,N,rule,49.585082872928176,50,{},feasible rounding
+ns,101,ns-101,125,E,rule,28.567219152854513,30,{},feasible rounding
+ns,101,ns-101,160,S,rule,60,50,{},feasible rounding
+ns,101,ns-101,215,W,rule,42.85128913443831,40,{},feasible rounding
+ns,101,ns-101,260,N,rule,60,40,{},feasible rounding
+ns,101,ns-101,305,E,rule,42.56767955801105,40,{},feasible rounding
+ns,101,ns-101,350,S,rule,60,50,{},feasible rounding
+ns,101,ns-101,405,W,rule,33.283977900552486,30,{},feasible rounding
+ns,101,ns-101,440,N,rule,60,50,{},feasible rounding
+ns,102,ns-102,0,N,rule,10,10,{},
+ns,102,ns-102,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,102,ns-102,30,S,rule,14.48379373848987,10,{},feasible rounding
+ns,102,ns-102,45,W,rule,13.700184162062616,10,{},feasible rounding
+ns,102,ns-102,60,N,rule,38.66795580110497,40,{},feasible rounding
+ns,102,ns-102,105,E,rule,21.266850828729282,20,{},feasible rounding
+ns,102,ns-102,130,S,rule,60,60,{},
+ns,102,ns-102,195,W,rule,32.80055248618784,30,{},feasible rounding
+ns,102,ns-102,230,N,rule,60,40,{},feasible rounding
+ns,102,ns-102,275,E,rule,35.417403314917124,40,{},feasible rounding
+ns,102,ns-102,320,S,rule,60,50,{},feasible rounding
+ns,102,ns-102,375,W,rule,37.55082872928177,40,{},feasible rounding
+ns,102,ns-102,420,N,rule,60,40,{},feasible rounding
+ns,102,ns-102,465,E,rule,45.60110497237569,50,{},feasible rounding
+ns,103,ns-103,0,N,rule,10,10,{},
+ns,103,ns-103,15,E,rule,13.366850828729282,10,{},feasible rounding
+ns,103,ns-103,30,S,rule,17.600644567219152,20,{},feasible rounding
+ns,103,ns-103,55,W,rule,17.81694290976059,20,{},feasible rounding
+ns,103,ns-103,80,N,rule,51.26878453038674,50,{},feasible rounding
+ns,103,ns-103,135,E,rule,37.617587476979736,40,{},feasible rounding
+ns,103,ns-103,180,S,rule,58.20193370165745,40,{},feasible rounding
+ns,103,ns-103,225,W,rule,43.05110497237569,40,{},feasible rounding
+ns,103,ns-103,270,N,rule,60,50,{},feasible rounding
+ns,103,ns-103,325,E,rule,39.53425414364641,40,{},feasible rounding
+ns,103,ns-103,370,S,rule,60,40,{},feasible rounding
+ns,103,ns-103,415,W,rule,39.20082872928177,40,{},feasible rounding
+ns,103,ns-103,460,N,rule,60,50,{},feasible rounding
+ns,104,ns-104,0,N,rule,10,10,{},
+ns,104,ns-104,15,E,rule,10,10,{},
+ns,104,ns-104,30,S,rule,18.183977900552485,20,{},feasible rounding
+ns,104,ns-104,55,W,rule,10.966850828729282,10,{},feasible rounding
+ns,104,ns-104,70,N,rule,35.834806629834254,40,{},feasible rounding
+ns,104,ns-104,115,E,rule,20.967127071823207,20,{},feasible rounding
+ns,104,ns-104,140,S,rule,60,60,{},
+ns,104,ns-104,205,W,rule,39.68425414364641,40,{},feasible rounding
+ns,104,ns-104,250,N,rule,60,30,{},feasible rounding
+ns,104,ns-104,285,E,rule,40.20119705340699,40,{},feasible rounding
+ns,104,ns-104,330,S,rule,60,60,{},
+ns,104,ns-104,395,W,rule,37.81740331491712,30,{},feasible rounding
+ns,104,ns-104,430,N,rule,60,40,{},feasible rounding
+ns,104,ns-104,475,E,rule,37.06740331491713,40,{},feasible rounding
+ns,105,ns-105,0,N,rule,10,10,{},
+ns,105,ns-105,15,E,rule,12.883425414364641,10,{},feasible rounding
+ns,105,ns-105,30,S,rule,18.667403314917127,20,{},feasible rounding
+ns,105,ns-105,55,W,rule,17.150368324125232,20,{},feasible rounding
+ns,105,ns-105,80,N,rule,37.701197053407,40,{},feasible rounding
+ns,105,ns-105,125,E,rule,32.10064456721915,30,{},feasible rounding
+ns,105,ns-105,160,S,rule,60,60,{},
+ns,105,ns-105,225,W,rule,32.80055248618784,30,{},feasible rounding
+ns,105,ns-105,260,N,rule,60,40,{},feasible rounding
+ns,105,ns-105,305,E,rule,41.81767955801105,40,{},feasible rounding
+ns,105,ns-105,350,S,rule,60,50,{},feasible rounding
+ns,105,ns-105,405,W,rule,43.95110497237569,40,{},feasible rounding
+ns,105,ns-105,450,N,rule,60,40,{},feasible rounding
+ns,106,ns-106,0,N,rule,10,10,{},
+ns,106,ns-106,15,E,rule,10,10,{},
+ns,106,ns-106,30,S,rule,18.084069981583795,20,{},feasible rounding
+ns,106,ns-106,55,W,rule,19.20046040515654,20,{},feasible rounding
+ns,106,ns-106,80,N,rule,46.38499079189687,50,{},feasible rounding
+ns,106,ns-106,135,E,rule,20.817034990791896,20,{},feasible rounding
+ns,106,ns-106,160,S,rule,60,60,{},
+ns,106,ns-106,225,W,rule,42.78453038674033,40,{},feasible rounding
+ns,106,ns-106,270,N,rule,60,30,{},feasible rounding
+ns,106,ns-106,305,E,rule,35.417403314917124,40,{},feasible rounding
+ns,106,ns-106,350,S,rule,60,60,{},
+ns,106,ns-106,415,W,rule,31.783977900552486,30,{},feasible rounding
+ns,106,ns-106,450,N,rule,60,40,{},feasible rounding
+ns,107,ns-107,0,N,rule,10,10,{},
+ns,107,ns-107,15,E,rule,10,10,{},
+ns,107,ns-107,30,S,rule,17.217127071823207,20,{},feasible rounding
+ns,107,ns-107,55,W,rule,14.383425414364641,10,{},feasible rounding
+ns,107,ns-107,70,N,rule,34.88453038674034,30,{},feasible rounding
+ns,107,ns-107,105,E,rule,23.583793738489874,20,{},feasible rounding
+ns,107,ns-107,130,S,rule,46.401657458563534,50,{},feasible rounding
+ns,107,ns-107,185,W,rule,28.183793738489868,30,{},feasible rounding
+ns,107,ns-107,220,N,rule,60,50,{},feasible rounding
+ns,107,ns-107,275,E,rule,44.91795580110497,40,{},feasible rounding
+ns,107,ns-107,320,S,rule,60,40,{},feasible rounding
+ns,107,ns-107,365,W,rule,23.133701657458563,20,{},feasible rounding
+ns,107,ns-107,390,N,rule,60,60,{},
+ns,107,ns-107,455,E,rule,34.43406998158379,30,{},feasible rounding
+ns,108,ns-108,0,N,rule,10,10,{},
+ns,108,ns-108,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,108,ns-108,30,S,rule,10.966850828729282,10,{},feasible rounding
+ns,108,ns-108,45,W,rule,14.433609576427257,10,{},feasible rounding
+ns,108,ns-108,60,N,rule,25.617403314917127,30,{},feasible rounding
+ns,108,ns-108,95,E,rule,13.866850828729282,10,{},feasible rounding
+ns,108,ns-108,110,S,rule,44.518139963167584,40,{},feasible rounding
+ns,108,ns-108,155,W,rule,30.633885819521176,30,{},feasible rounding
+ns,108,ns-108,190,N,rule,47.75147329650091,50,{},feasible rounding
+ns,108,ns-108,245,E,rule,26.400276243093924,30,{},feasible rounding
+ns,108,ns-108,280,S,rule,60,50,{},feasible rounding
+ns,108,ns-108,335,W,rule,37.06740331491713,40,{},feasible rounding
+ns,108,ns-108,380,N,rule,60,40,{},feasible rounding
+ns,108,ns-108,425,E,rule,30.91712707182321,30,{},feasible rounding
+ns,108,ns-108,460,S,rule,60,60,{},
+ew,101,ew-101,0,N,rule,10,10,{},
+ew,101,ew-101,15,E,rule,10,10,{},
+ew,101,ew-101,30,S,rule,13.433609576427257,10,{},feasible rounding
+ew,101,ew-101,45,W,rule,19.8841620626151,20,{},feasible rounding
+ew,101,ew-101,70,N,rule,21.900644567219157,20,{},feasible rounding
+ew,101,ew-101,95,E,rule,48.851749539594834,50,{},feasible rounding
+ew,101,ew-101,150,S,rule,31.133885819521176,30,{},feasible rounding
+ew,101,ew-101,185,W,rule,60,50,{},feasible rounding
+ew,101,ew-101,240,N,rule,38.60092081031308,40,{},feasible rounding
+ew,101,ew-101,285,E,rule,60,40,{},feasible rounding
+ew,101,ew-101,330,S,rule,45.18453038674033,50,{},feasible rounding
+ew,101,ew-101,385,W,rule,60,40,{},feasible rounding
+ew,101,ew-101,430,N,rule,39.68425414364641,40,{},feasible rounding
+ew,101,ew-101,475,E,rule,60,50,{},feasible rounding
+ew,102,ew-102,0,N,rule,10,10,{},
+ew,102,ew-102,15,E,rule,13.850276243093923,10,{},feasible rounding
+ew,102,ew-102,30,S,rule,10.48342541436464,10,{},feasible rounding
+ew,102,ew-102,45,W,rule,25.701012891344384,30,{},feasible rounding
+ew,102,ew-102,80,N,rule,24.08388581952118,20,{},feasible rounding
+ew,102,ew-102,105,E,rule,54.21860036832412,50,{},feasible rounding
+ew,102,ew-102,160,S,rule,38.001104972375686,40,{},feasible rounding
+ew,102,ew-102,205,W,rule,60,40,{},feasible rounding
+ew,102,ew-102,250,N,rule,39.95082872928177,40,{},feasible rounding
+ew,102,ew-102,295,E,rule,60,50,{},feasible rounding
+ew,102,ew-102,350,S,rule,37.55082872928177,40,{},feasible rounding
+ew,102,ew-102,395,W,rule,60,40,{},feasible rounding
+ew,102,ew-102,440,N,rule,23.31694290976059,20,{},feasible rounding
+ew,102,ew-102,465,E,rule,60,60,{},
+ew,103,ew-103,0,N,rule,10,10,{},
+ew,103,ew-103,15,E,rule,10.966850828729282,10,{},feasible rounding
+ew,103,ew-103,30,S,rule,10.48342541436464,10,{},feasible rounding
+ew,103,ew-103,45,W,rule,29.701012891344384,30,{},feasible rounding
+ew,103,ew-103,80,N,rule,12.883425414364641,10,{},feasible rounding
+ew,103,ew-103,95,E,rule,54.06841620626152,50,{},feasible rounding
+ew,103,ew-103,150,S,rule,22.80046040515654,20,{},feasible rounding
+ew,103,ew-103,175,W,rule,60,60,{},
+ew,103,ew-103,240,N,rule,48.70138121546961,50,{},feasible rounding
+ew,103,ew-103,295,E,rule,60,20,{},feasible rounding
+ew,103,ew-103,320,S,rule,25.58388581952118,30,{},feasible rounding
+ew,103,ew-103,355,W,rule,60,60,{},
+ew,103,ew-103,420,N,rule,32.633885819521176,30,{},feasible rounding
+ew,103,ew-103,455,E,rule,60,40,{},feasible rounding
+ew,104,ew-104,0,N,rule,10,10,{},
+ew,104,ew-104,15,E,rule,14.817127071823204,10,{},feasible rounding
+ew,104,ew-104,30,S,rule,10.48342541436464,10,{},feasible rounding
+ew,104,ew-104,45,W,rule,22.83443830570902,20,{},feasible rounding
+ew,104,ew-104,70,N,rule,10.48342541436464,10,{},feasible rounding
+ew,104,ew-104,85,E,rule,56.01860036832413,60,{},feasible rounding
+ew,104,ew-104,150,S,rule,32.90082872928177,30,{},feasible rounding
+ew,104,ew-104,185,W,rule,60,40,{},feasible rounding
+ew,104,ew-104,230,N,rule,42.08425414364641,40,{},feasible rounding
+ew,104,ew-104,275,E,rule,60,50,{},feasible rounding
+ew,104,ew-104,330,S,rule,39.46740331491713,40,{},feasible rounding
+ew,104,ew-104,375,W,rule,60,40,{},feasible rounding
+ew,104,ew-104,420,N,rule,45.66795580110497,50,{},feasible rounding
+ew,104,ew-104,475,E,rule,60,40,{},feasible rounding
+ew,105,ew-105,0,N,rule,10,10,{},
+ew,105,ew-105,15,E,rule,13.366850828729282,10,{},feasible rounding
+ew,105,ew-105,30,S,rule,11.450276243093922,10,{},feasible rounding
+ew,105,ew-105,45,W,rule,27.551012891344385,30,{},feasible rounding
+ew,105,ew-105,80,N,rule,18.78379373848987,20,{},feasible rounding
+ew,105,ew-105,105,E,rule,60,60,{},
+ew,105,ew-105,170,S,rule,35.417403314917124,40,{},feasible rounding
+ew,105,ew-105,215,W,rule,60,30,{},feasible rounding
+ew,105,ew-105,250,N,rule,29.017127071823207,30,{},feasible rounding
+ew,105,ew-105,285,E,rule,60,60,{},
+ew,105,ew-105,350,S,rule,37.81740331491712,40,{},feasible rounding
+ew,105,ew-105,395,W,rule,60,30,{},feasible rounding
+ew,105,ew-105,430,N,rule,33.283977900552486,30,{},feasible rounding
+ew,105,ew-105,465,E,rule,60,60,{},
+ew,106,ew-106,0,N,rule,10,10,{},
+ew,106,ew-106,15,E,rule,14.333701657458564,10,{},feasible rounding
+ew,106,ew-106,30,S,rule,10,10,{},
+ew,106,ew-106,45,W,rule,32.06786372007366,30,{},feasible rounding
+ew,106,ew-106,80,N,rule,15.266942909760589,20,{},feasible rounding
+ew,106,ew-106,105,E,rule,54.96850828729282,50,{},feasible rounding
+ew,106,ew-106,160,S,rule,43.68443830570902,40,{},feasible rounding
+ew,106,ew-106,205,W,rule,60,40,{},feasible rounding
+ew,106,ew-106,250,N,rule,42.08425414364641,40,{},feasible rounding
+ew,106,ew-106,295,E,rule,60,50,{},feasible rounding
+ew,106,ew-106,350,S,rule,41.81767955801105,40,{},feasible rounding
+ew,106,ew-106,395,W,rule,60,40,{},feasible rounding
+ew,106,ew-106,440,N,rule,37.55082872928177,40,{},feasible rounding
+ew,107,ew-107,0,N,rule,10,10,{},
+ew,107,ew-107,15,E,rule,16.25027624309392,20,{},feasible rounding
+ew,107,ew-107,40,S,rule,16.233701657458564,20,{},feasible rounding
+ew,107,ew-107,65,W,rule,23.917679558011052,20,{},feasible rounding
+ew,107,ew-107,90,N,rule,21.150276243093924,20,{},feasible rounding
+ew,107,ew-107,115,E,rule,57.25202578268876,60,{},feasible rounding
+ew,107,ew-107,180,S,rule,30.650552486187845,30,{},feasible rounding
+ew,107,ew-107,215,W,rule,60,40,{},feasible rounding
+ew,107,ew-107,260,N,rule,37.55082872928177,40,{},feasible rounding
+ew,107,ew-107,305,E,rule,60,50,{},feasible rounding
+ew,107,ew-107,360,S,rule,40.16767955801105,40,{},feasible rounding
+ew,107,ew-107,405,W,rule,60,40,{},feasible rounding
+ew,107,ew-107,450,N,rule,32.36731123388582,30,{},feasible rounding
+ew,108,ew-108,0,N,rule,10,10,{},
+ew,108,ew-108,15,E,rule,18.183977900552485,20,{},feasible rounding
+ew,108,ew-108,40,S,rule,12.633425414364641,10,{},feasible rounding
+ew,108,ew-108,55,W,rule,32.23453038674033,30,{},feasible rounding
+ew,108,ew-108,90,N,rule,22.30036832412523,20,{},feasible rounding
+ew,108,ew-108,115,E,rule,58.40202578268876,60,{},feasible rounding
+ew,108,ew-108,180,S,rule,33.10064456721915,30,{},feasible rounding
+ew,108,ew-108,215,W,rule,60,40,{},feasible rounding
+ew,108,ew-108,260,N,rule,23.30036832412523,20,{},feasible rounding
+ew,108,ew-108,285,E,rule,60,60,{},
+ew,108,ew-108,350,S,rule,30.667127071823206,30,{},feasible rounding
+ew,108,ew-108,385,W,rule,60,40,{},feasible rounding
+ew,108,ew-108,430,N,rule,23.600552486187844,20,{},feasible rounding
+ew,108,ew-108,455,E,rule,60,60,{},
+surge,101,surge-101,0,N,rule,10,10,{},
+surge,101,surge-101,15,E,rule,10.966850828729282,10,{},feasible rounding
+surge,101,surge-101,30,S,rule,10.48342541436464,10,{},feasible rounding
+surge,101,surge-101,45,W,rule,20.283701657458565,20,{},feasible rounding
+surge,101,surge-101,70,N,rule,24.317219152854513,20,{},feasible rounding
+surge,101,surge-101,95,E,rule,27.534069981583798,30,{},feasible rounding
+surge,101,surge-101,130,S,rule,27.983885819521177,30,{},feasible rounding
+surge,101,surge-101,165,W,rule,43.00128913443831,40,{},feasible rounding
+surge,101,surge-101,210,N,rule,49.018139963167584,50,{},feasible rounding
+surge,101,surge-101,265,E,rule,60,40,{},feasible rounding
+surge,101,surge-101,310,S,rule,60,40,{},feasible rounding
+surge,101,surge-101,355,W,rule,60,50,{},feasible rounding
+surge,101,surge-101,410,N,rule,60,40,{},feasible rounding
+surge,101,surge-101,455,E,rule,60,40,{},feasible rounding
+surge,102,surge-102,0,N,rule,10,10,{},
+surge,102,surge-102,15,E,rule,13.366850828729282,10,{},feasible rounding
+surge,102,surge-102,30,S,rule,10.48342541436464,10,{},feasible rounding
+surge,102,surge-102,45,W,rule,13.600276243093923,10,{},feasible rounding
+surge,102,surge-102,60,N,rule,13.850276243093923,10,{},feasible rounding
+surge,102,surge-102,75,E,rule,34.10092081031308,30,{},feasible rounding
+surge,102,surge-102,110,S,rule,32.46749539594843,30,{},feasible rounding
+surge,102,surge-102,145,W,rule,22.53379373848987,20,{},feasible rounding
+surge,102,surge-102,170,N,rule,27.650644567219157,30,{},feasible rounding
+surge,102,surge-102,205,E,rule,32.20064456721916,30,{},feasible rounding
+surge,102,surge-102,240,S,rule,48.33489871086556,50,{},feasible rounding
+surge,102,surge-102,295,W,rule,60,50,{},feasible rounding
+surge,102,surge-102,350,N,rule,60,30,{},feasible rounding
+surge,102,surge-102,385,E,rule,60,50,{},feasible rounding
+surge,102,surge-102,440,S,rule,59.85193370165746,50,{},feasible rounding
+surge,103,surge-103,0,N,rule,10,10,{},
+surge,103,surge-103,15,E,rule,13.366850828729282,10,{},feasible rounding
+surge,103,surge-103,30,S,rule,16.63379373848987,20,{},feasible rounding
+surge,103,surge-103,55,W,rule,10.48342541436464,10,{},feasible rounding
+surge,103,surge-103,70,N,rule,18.55036832412523,20,{},feasible rounding
+surge,103,surge-103,95,E,rule,35.684254143646406,40,{},feasible rounding
+surge,103,surge-103,140,S,rule,35.03425414364641,40,{},feasible rounding
+surge,103,surge-103,185,W,rule,33.78434622467771,30,{},feasible rounding
+surge,103,surge-103,220,N,rule,36.667955801104966,40,{},feasible rounding
+surge,103,surge-103,265,E,rule,55.85165745856354,60,{},feasible rounding
+surge,103,surge-103,330,S,rule,60,30,{},feasible rounding
+surge,103,surge-103,365,W,rule,60,40,{},feasible rounding
+surge,103,surge-103,410,N,rule,60,60,{},
+surge,103,surge-103,475,E,rule,59.36850828729282,30,{},feasible rounding
+surge,104,surge-104,0,N,rule,10,10,{},
+surge,104,surge-104,15,E,rule,10,10,{},
+surge,104,surge-104,30,S,rule,13.850276243093923,10,{},feasible rounding
+surge,104,surge-104,45,W,rule,10.48342541436464,10,{},feasible rounding
+surge,104,surge-104,60,N,rule,15.583609576427257,20,{},feasible rounding
+surge,104,surge-104,85,E,rule,16.16694290976059,20,{},feasible rounding
+surge,104,surge-104,110,S,rule,24.183793738489875,20,{},feasible rounding
+surge,104,surge-104,135,W,rule,29.85073664825046,30,{},feasible rounding
+surge,104,surge-104,170,N,rule,30.434069981583797,30,{},feasible rounding
+surge,104,surge-104,205,E,rule,27.98397790055249,30,{},feasible rounding
+surge,104,surge-104,240,S,rule,59.635635359116016,60,{},feasible rounding
+surge,104,surge-104,305,W,rule,60,40,{},feasible rounding
+surge,104,surge-104,350,N,rule,60,30,{},feasible rounding
+surge,104,surge-104,385,E,rule,60,60,{},
+surge,104,surge-104,450,S,rule,60,40,{},feasible rounding
+surge,105,surge-105,0,N,rule,10,10,{},
+surge,105,surge-105,15,E,rule,10.966850828729282,10,{},feasible rounding
+surge,105,surge-105,30,S,rule,11.933701657458563,10,{},feasible rounding
+surge,105,surge-105,45,W,rule,13.183609576427257,10,{},feasible rounding
+surge,105,surge-105,60,N,rule,18.283793738489873,20,{},feasible rounding
+surge,105,surge-105,85,E,rule,22.867127071823205,20,{},feasible rounding
+surge,105,surge-105,110,S,rule,24.667219152854514,20,{},feasible rounding
+surge,105,surge-105,135,W,rule,34.30082872928177,30,{},feasible rounding
+surge,105,surge-105,170,N,rule,21.83397790055249,20,{},feasible rounding
+surge,105,surge-105,195,E,rule,37.434254143646406,40,{},feasible rounding
+surge,105,surge-105,240,S,rule,49.38499079189687,50,{},feasible rounding
+surge,105,surge-105,295,W,rule,60,40,{},feasible rounding
+surge,105,surge-105,340,N,rule,60,40,{},feasible rounding
+surge,105,surge-105,385,E,rule,60,50,{},feasible rounding
+surge,105,surge-105,440,S,rule,60,40,{},feasible rounding
+surge,106,surge-106,0,N,rule,10,10,{},
+surge,106,surge-106,15,E,rule,10.48342541436464,10,{},feasible rounding
+surge,106,surge-106,30,S,rule,11.450276243093922,10,{},feasible rounding
+surge,106,surge-106,45,W,rule,11.933701657458563,10,{},feasible rounding
+surge,106,surge-106,60,N,rule,19.517219152854512,20,{},feasible rounding
+surge,106,surge-106,85,E,rule,22.950368324125233,20,{},feasible rounding
+surge,106,surge-106,110,S,rule,30.58406998158379,30,{},feasible rounding
+surge,106,surge-106,145,W,rule,35.03425414364641,40,{},feasible rounding
+surge,106,surge-106,190,N,rule,39.30110497237569,40,{},feasible rounding
+surge,106,surge-106,235,E,rule,42.468047882136275,40,{},feasible rounding
+surge,106,surge-106,280,S,rule,60,50,{},feasible rounding
+surge,106,surge-106,335,W,rule,60,40,{},feasible rounding
+surge,106,surge-106,380,N,rule,60,40,{},feasible rounding
+surge,106,surge-106,425,E,rule,60,50,{},feasible rounding
+surge,107,surge-107,0,N,rule,10,10,{},
+surge,107,surge-107,15,E,rule,10,10,{},
+surge,107,surge-107,30,S,rule,10.966850828729282,10,{},feasible rounding
+surge,107,surge-107,45,W,rule,15.600184162062616,20,{},feasible rounding
+surge,107,surge-107,70,N,rule,20.267127071823207,20,{},feasible rounding
+surge,107,surge-107,95,E,rule,20.217034990791895,20,{},feasible rounding
+surge,107,surge-107,120,S,rule,24.683793738489875,20,{},feasible rounding
+surge,107,surge-107,145,W,rule,36.73443830570902,40,{},feasible rounding
+surge,107,surge-107,190,N,rule,13.383425414364641,10,{},feasible rounding
+surge,107,surge-107,205,E,rule,35.06767955801105,40,{},feasible rounding
+surge,107,surge-107,250,S,rule,51.36906077348066,50,{},feasible rounding
+surge,107,surge-107,305,W,rule,60,40,{},feasible rounding
+surge,107,surge-107,350,N,rule,60,40,{},feasible rounding
+surge,107,surge-107,395,E,rule,60,50,{},feasible rounding
+surge,107,surge-107,450,S,rule,60,40,{},feasible rounding
+surge,108,surge-108,0,N,rule,10,10,{},
+surge,108,surge-108,15,E,rule,10,10,{},
+surge,108,surge-108,30,S,rule,14.333701657458564,10,{},feasible rounding
+surge,108,surge-108,45,W,rule,15.600184162062616,20,{},feasible rounding
+surge,108,surge-108,70,N,rule,18.233701657458564,20,{},feasible rounding
+surge,108,surge-108,95,E,rule,24.700368324125233,20,{},feasible rounding
+surge,108,surge-108,120,S,rule,39.21767955801105,40,{},feasible rounding
+surge,108,surge-108,165,W,rule,32.667403314917124,30,{},feasible rounding
+surge,108,surge-108,200,N,rule,32.667403314917124,30,{},feasible rounding
+surge,108,surge-108,235,E,rule,41.067771639042356,40,{},feasible rounding
+surge,108,surge-108,280,S,rule,60,60,{},
+surge,108,surge-108,345,W,rule,60,30,{},feasible rounding
+surge,108,surge-108,380,N,rule,60,40,{},feasible rounding
+surge,108,surge-108,425,E,rule,60,60,{},
+asymmetric,108,asymmetric-108,0,N,rule,10,10,{},
+asymmetric,108,asymmetric-108,15,E,rule,10,10,{},
+asymmetric,108,asymmetric-108,30,S,rule,16.733701657458564,20,{},feasible rounding
+asymmetric,108,asymmetric-108,55,W,rule,10.48342541436464,10,{},feasible rounding
+asymmetric,108,asymmetric-108,70,N,rule,29.4841620626151,30,{},feasible rounding
+asymmetric,108,asymmetric-108,105,E,rule,19.633701657458563,20,{},feasible rounding
+asymmetric,108,asymmetric-108,130,S,rule,34.20092081031307,30,{},feasible rounding
+asymmetric,108,asymmetric-108,165,W,rule,22.683793738489875,20,{},feasible rounding
+asymmetric,108,asymmetric-108,190,N,rule,56.118600368324124,60,{},feasible rounding
+asymmetric,108,asymmetric-108,255,E,rule,40.65110497237569,40,{},feasible rounding
+asymmetric,108,asymmetric-108,300,S,rule,46.084530386740326,30,{},feasible rounding
+asymmetric,108,asymmetric-108,335,W,rule,41.81767955801105,40,{},feasible rounding
+asymmetric,108,asymmetric-108,380,N,rule,60,60,{},
+asymmetric,108,asymmetric-108,445,E,rule,30.467403314917128,30,{},feasible rounding
+varying,108,varying-108,0,N,rule,10,10,{},
+varying,108,varying-108,15,E,rule,10,10,{},
+varying,108,varying-108,30,S,rule,21.11731123388582,20,{},feasible rounding
+varying,108,varying-108,55,W,rule,22.917127071823206,20,{},feasible rounding
+varying,108,varying-108,80,N,rule,36.067771639042356,40,{},feasible rounding
+varying,108,varying-108,125,E,rule,43.05138121546961,40,{},feasible rounding
+varying,108,varying-108,170,S,rule,47.551289134438306,50,{},feasible rounding
+varying,108,varying-108,225,W,rule,26.883701657458563,30,{},feasible rounding
+varying,108,varying-108,260,N,rule,55.10165745856354,50,{},feasible rounding
+varying,108,varying-108,315,E,rule,41.334254143646405,40,{},feasible rounding
+varying,108,varying-108,360,S,rule,42.101381215469615,40,{},feasible rounding
+varying,108,varying-108,405,W,rule,60,50,{},feasible rounding
+varying,108,varying-108,460,N,rule,46.084530386740326,40,{},feasible rounding

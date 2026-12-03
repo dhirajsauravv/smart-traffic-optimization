@@ -1,0 +1,187 @@
+{
+  "road_m": 300,
+  "terminal_weight": 0.10,
+  "speed_mps": 12.5,
+  "lane_width_m": 3.2,
+  "min_green": 10,
+  "max_green": 60,
+  "yellow": 3,
+  "all_red": 2,
+  "max_red": 150,
+  "fixed_green": 30,
+  "candidates": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "interval": 5,
+  "horizon": 120,
+  "weights": {
+    "waiting": 0.4,
+    "queue": 0.3,
+    "deficit": 0.2,
+    "fairness": 0.1
+  },
+  "scales": {
+    "waiting": 30,
+    "queue": 20,
+    "fairness": 120
+  },
+  "rates": {
+    "low": [
+      130,
+      110,
+      150,
+      100
+    ],
+    "moderate": [
+      380,
+      330,
+      410,
+      350
+    ],
+    "heavy": [
+      800,
+      740,
+      810,
+      760
+    ],
+    "morning": [
+      780,
+      440,
+      680,
+      320
+    ],
+    "evening": [
+      360,
+      720,
+      430,
+      820
+    ],
+    "ns": [
+      780,
+      180,
+      720,
+      190
+    ],
+    "ew": [
+      180,
+      760,
+      210,
+      800
+    ],
+    "surge": [
+      330,
+      320,
+      350,
+      310
+    ],
+    "asymmetric": [
+      950,
+      170,
+      250,
+      110
+    ],
+    "varying": [
+      500,
+      400,
+      450,
+      350
+    ]
+  },
+  "mix": {
+    "car": 0.55,
+    "motorcycle": 0.24,
+    "bus": 0.05,
+    "truck": 0.06,
+    "auto": 0.1
+  },
+  "turns": [
+    [
+      0.2,
+      0.65,
+      0.15
+    ],
+    [
+      0.25,
+      0.55,
+      0.2
+    ],
+    [
+      0.15,
+      0.65,
+      0.2
+    ],
+    [
+      0.25,
+      0.6,
+      0.15
+    ]
+  ],
+  "arrival": "poisson",
+  "profiles": {
+    "smoke": {
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "scenarios": [
+        "moderate",
+        "ns",
+        "surge"
+      ],
+      "unseen": [
+        "surge"
+      ],
+      "seconds": 180,
+      "warmup": 20,
+      "every": 1,
+      "limit": 4,
+      "candidates": [
+        10,
+        30,
+        60
+      ],
+      "horizon": 120
+    },
+    "full": {
+      "evaluation_seeds": [801, 802, 803],
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "scenarios": [
+        "low",
+        "moderate",
+        "heavy",
+        "morning",
+        "evening",
+        "ns",
+        "ew",
+        "surge",
+        "asymmetric",
+        "varying"
+      ],
+      "unseen": [
+        "asymmetric",
+        "varying"
+      ],
+      "seconds": 480,
+      "warmup": 120,
+      "every": 3,
+      "limit": 5
+    }
+  }
+}

@@ -1,0 +1,84 @@
+scenario,seed,episode,time,approach,policy,requested,green,costs,override
+moderate,11,moderate-11,0,N,rule,10,10,{},
+moderate,11,moderate-11,15,E,rule,10,10,{},
+moderate,11,moderate-11,30,S,rule,13.75036832412523,10,{},feasible rounding
+moderate,11,moderate-11,45,W,rule,13.75036832412523,10,{},feasible rounding
+moderate,11,moderate-11,60,N,rule,20.783701657458565,30,{},feasible rounding
+moderate,11,moderate-11,95,E,rule,20.56694290976059,30,{},feasible rounding
+moderate,11,moderate-11,130,S,rule,45.868047882136274,60,{},feasible rounding
+moderate,22,moderate-22,0,N,rule,10,10,{},
+moderate,22,moderate-22,15,E,rule,10.48342541436464,10,{},feasible rounding
+moderate,22,moderate-22,30,S,rule,14.717219152854511,10,{},feasible rounding
+moderate,22,moderate-22,45,W,rule,16.63379373848987,10,{},feasible rounding
+moderate,22,moderate-22,60,N,rule,11.450276243093922,10,{},feasible rounding
+moderate,22,moderate-22,75,E,rule,34.75101289134438,30,{},feasible rounding
+moderate,22,moderate-22,110,S,rule,47.16813996316759,60,{},feasible rounding
+moderate,22,moderate-22,175,W,rule,44.25119705340699,30,{},feasible rounding
+moderate,33,moderate-33,0,N,rule,10,10,{},
+moderate,33,moderate-33,15,E,rule,12.883425414364641,10,{},feasible rounding
+moderate,33,moderate-33,30,S,rule,10.48342541436464,10,{},feasible rounding
+moderate,33,moderate-33,45,W,rule,17.55046040515654,10,{},feasible rounding
+moderate,33,moderate-33,60,N,rule,19.683885819521176,10,{},feasible rounding
+moderate,33,moderate-33,75,E,rule,22.81731123388582,30,{},feasible rounding
+moderate,33,moderate-33,110,S,rule,33.867587476979736,30,{},feasible rounding
+moderate,33,moderate-33,145,W,rule,50.73471454880295,60,{},feasible rounding
+moderate,44,moderate-44,0,N,rule,10,10,{},
+moderate,44,moderate-44,15,E,rule,12.883425414364641,10,{},feasible rounding
+moderate,44,moderate-44,30,S,rule,16.233701657458564,10,{},feasible rounding
+moderate,44,moderate-44,45,W,rule,10.48342541436464,10,{},feasible rounding
+moderate,44,moderate-44,60,N,rule,34.067771639042356,30,{},feasible rounding
+moderate,44,moderate-44,95,E,rule,42.718047882136275,30,{},feasible rounding
+moderate,44,moderate-44,130,S,rule,32.334069981583795,30,{},feasible rounding
+moderate,44,moderate-44,165,W,rule,45.084530386740326,60,{},feasible rounding
+moderate,55,moderate-55,0,N,rule,10,10,{},
+moderate,55,moderate-55,15,E,rule,13.366850828729282,10,{},feasible rounding
+moderate,55,moderate-55,30,S,rule,11.450276243093922,10,{},feasible rounding
+moderate,55,moderate-55,45,W,rule,14.033517495395948,10,{},feasible rounding
+moderate,55,moderate-55,60,N,rule,23.134069981583796,30,{},feasible rounding
+moderate,55,moderate-55,95,E,rule,24.433793738489875,30,{},feasible rounding
+moderate,55,moderate-55,130,S,rule,33.18434622467772,30,{},feasible rounding
+moderate,55,moderate-55,165,W,rule,35.1342541436464,30,{},feasible rounding
+ns,11,ns-11,0,N,rule,10,10,{},
+ns,11,ns-11,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,11,ns-11,30,S,rule,11.933701657458563,10,{},feasible rounding
+ns,11,ns-11,45,W,rule,10.966850828729282,10,{},feasible rounding
+ns,11,ns-11,60,N,rule,28.400828729281766,30,{},feasible rounding
+ns,11,ns-11,95,E,rule,24.550644567219155,30,{},feasible rounding
+ns,11,ns-11,130,S,rule,48.50156537753223,60,{},feasible rounding
+ns,22,ns-22,0,N,rule,10,10,{},
+ns,22,ns-22,15,E,rule,13.366850828729282,10,{},feasible rounding
+ns,22,ns-22,30,S,rule,14.35082872928177,10,{},feasible rounding
+ns,22,ns-22,45,W,rule,10.48342541436464,10,{},feasible rounding
+ns,22,ns-22,60,N,rule,28.68425414364641,30,{},feasible rounding
+ns,22,ns-22,95,E,rule,30.900828729281766,30,{},feasible rounding
+ns,22,ns-22,130,S,rule,60,60,{},
+ns,33,ns-33,0,N,rule,10,10,{},
+ns,33,ns-33,15,E,rule,13.366850828729282,10,{},feasible rounding
+ns,33,ns-33,30,S,rule,15.300552486187845,10,{},feasible rounding
+ns,33,ns-33,45,W,rule,17.650276243093924,10,{},feasible rounding
+ns,33,ns-33,60,N,rule,34.684806629834256,30,{},feasible rounding
+ns,33,ns-33,95,E,rule,31.084069981583795,30,{},feasible rounding
+ns,33,ns-33,130,S,rule,59.06869244935543,60,{},feasible rounding
+ns,44,ns-44,0,N,rule,10,10,{},
+ns,44,ns-44,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,44,ns-44,30,S,rule,13.917034990791898,10,{},feasible rounding
+ns,44,ns-44,45,W,rule,12.883425414364641,10,{},feasible rounding
+ns,44,ns-44,60,N,rule,39.63471454880295,30,{},feasible rounding
+ns,44,ns-44,95,E,rule,16.866850828729284,10,{},feasible rounding
+ns,44,ns-44,110,S,rule,52.184990791896865,60,{},feasible rounding
+ns,44,ns-44,175,W,rule,30.233885819521177,30,{},feasible rounding
+ns,55,ns-55,0,N,rule,10,10,{},
+ns,55,ns-55,15,E,rule,10.48342541436464,10,{},feasible rounding
+ns,55,ns-55,30,S,rule,12.900552486187845,10,{},feasible rounding
+ns,55,ns-55,45,W,rule,16.317034990791896,10,{},feasible rounding
+ns,55,ns-55,60,N,rule,40.06860036832413,30,{},feasible rounding
+ns,55,ns-55,95,E,rule,20.067034990791896,30,{},feasible rounding
+ns,55,ns-55,130,S,rule,57.68591160220994,60,{},feasible rounding
+surge,55,surge-55,0,N,rule,10,10,{},
+surge,55,surge-55,15,E,rule,10,10,{},
+surge,55,surge-55,30,S,rule,13.366850828729282,10,{},feasible rounding
+surge,55,surge-55,45,W,rule,15.100184162062616,10,{},feasible rounding
+surge,55,surge-55,60,N,rule,16.55046040515654,10,{},feasible rounding
+surge,55,surge-55,75,E,rule,13.966758747697975,10,{},feasible rounding
+surge,55,surge-55,90,S,rule,34.117863720073665,30,{},feasible rounding
+surge,55,surge-55,125,W,rule,45.58489871086556,60,{},feasible rounding

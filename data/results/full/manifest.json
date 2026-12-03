@@ -1,0 +1,281 @@
+{
+  "settings": {
+    "road_m": 300,
+    "terminal_weight": 0.1,
+    "speed_mps": 12.5,
+    "lane_width_m": 3.2,
+    "min_green": 10,
+    "max_green": 60,
+    "yellow": 3,
+    "all_red": 2,
+    "max_red": 150,
+    "fixed_green": 30,
+    "candidates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "interval": 5,
+    "horizon": 120,
+    "weights": {
+      "waiting": 0.4,
+      "queue": 0.3,
+      "deficit": 0.2,
+      "fairness": 0.1
+    },
+    "scales": {
+      "waiting": 30,
+      "queue": 20,
+      "fairness": 120
+    },
+    "rates": {
+      "low": [
+        130,
+        110,
+        150,
+        100
+      ],
+      "moderate": [
+        380,
+        330,
+        410,
+        350
+      ],
+      "heavy": [
+        800,
+        740,
+        810,
+        760
+      ],
+      "morning": [
+        780,
+        440,
+        680,
+        320
+      ],
+      "evening": [
+        360,
+        720,
+        430,
+        820
+      ],
+      "ns": [
+        780,
+        180,
+        720,
+        190
+      ],
+      "ew": [
+        180,
+        760,
+        210,
+        800
+      ],
+      "surge": [
+        330,
+        320,
+        350,
+        310
+      ],
+      "asymmetric": [
+        950,
+        170,
+        250,
+        110
+      ],
+      "varying": [
+        500,
+        400,
+        450,
+        350
+      ]
+    },
+    "mix": {
+      "car": 0.55,
+      "motorcycle": 0.24,
+      "bus": 0.05,
+      "truck": 0.06,
+      "auto": 0.1
+    },
+    "turns": [
+      [
+        0.2,
+        0.65,
+        0.15
+      ],
+      [
+        0.25,
+        0.55,
+        0.2
+      ],
+      [
+        0.15,
+        0.65,
+        0.2
+      ],
+      [
+        0.25,
+        0.6,
+        0.15
+      ]
+    ],
+    "arrival": "poisson",
+    "profiles": {
+      "smoke": {
+        "seeds": [
+          11,
+          22,
+          33,
+          44,
+          55
+        ],
+        "scenarios": [
+          "moderate",
+          "ns",
+          "surge"
+        ],
+        "unseen": [
+          "surge"
+        ],
+        "seconds": 180,
+        "warmup": 20,
+        "every": 1,
+        "limit": 4,
+        "candidates": [
+          10,
+          30,
+          60
+        ],
+        "horizon": 120
+      },
+      "full": {
+        "evaluation_seeds": [
+          801,
+          802,
+          803
+        ],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108
+        ],
+        "scenarios": [
+          "low",
+          "moderate",
+          "heavy",
+          "morning",
+          "evening",
+          "ns",
+          "ew",
+          "surge",
+          "asymmetric",
+          "varying"
+        ],
+        "unseen": [
+          "asymmetric",
+          "varying"
+        ],
+        "seconds": 480,
+        "warmup": 120,
+        "every": 3,
+        "limit": 5
+      }
+    },
+    "evaluation_seeds": [
+      801,
+      802,
+      803
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "scenarios": [
+      "low",
+      "moderate",
+      "heavy",
+      "morning",
+      "evening",
+      "ns",
+      "ew",
+      "surge",
+      "asymmetric",
+      "varying"
+    ],
+    "unseen": [
+      "asymmetric",
+      "varying"
+    ],
+    "seconds": 480,
+    "warmup": 120,
+    "every": 3,
+    "limit": 5,
+    "profile": "full"
+  },
+  "packages": {
+    "python": "3.13.18",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "plotly": "6.9.0",
+    "streamlit": "1.68.0"
+  },
+  "sumo": "Eclipse SUMO sumo 1.28.0",
+  "sha256": {
+    "data/processed/full/states.csv": "c6d7cf870e38db33229fe4561599f42662041ed8c3385e7116725c36930e56d3",
+    "data/processed/full/actions.csv": "eadafbb370e4018fdef989bd9c1241c1fe994bffbd66be66e68a666a70b08574",
+    "models/full/rf.joblib": "281fcf1b4f9cbfa1c169b1afe547ccc5bd7a5420cc6da384c7756cac10ddda5b",
+    "models/full/xgb.joblib": "1d99ac1175e905e1f9320eafb41a815cb8cfee0b89b62a789e9c6335a7d79bb5",
+    "data/raw/full/observations.csv": "de7e8087e63e1beb130d966255dd68d1bdcbd1560347829cdc4478ad1216af99",
+    "data/results/full/evaluation.csv": "2db067adf8db91c732683d3a61ea93f4a164c97e3ad3eaf3b62ff8bfa2aa063b",
+    "simulation/scenarios/full/low-801/traffic.rou.xml": "4c7e94279532b12b2af800d8e9213bc4d034cb86f57f4792e777aabc2e685741",
+    "simulation/scenarios/full/low-802/traffic.rou.xml": "221942f6029ea71d2473dd522cfc9de15828602d406f2e5f4dd0c2861f34a364",
+    "simulation/scenarios/full/low-803/traffic.rou.xml": "29eab26b535f7df4ebc2cbee431502f90d20849c684c0d7ed0d2a147d2b0fcdd",
+    "simulation/scenarios/full/moderate-801/traffic.rou.xml": "73a7b0911b3ddcb64d6a893f584babb477a327a3f075036cdb0685fcdd6a010e",
+    "simulation/scenarios/full/moderate-802/traffic.rou.xml": "8f522c25695ce63bd64968527c007090ff0fcc5c517e5a7074a9189231bf7c7c",
+    "simulation/scenarios/full/moderate-803/traffic.rou.xml": "87de01b37a265327715f52f4fe2b910a61d045b8086a0103d0fc4df9068bdcf1",
+    "simulation/scenarios/full/heavy-801/traffic.rou.xml": "0916d5b10ac42672adac52ed80e716ee69c4bad051b2d9858654d4c793a33870",
+    "simulation/scenarios/full/heavy-802/traffic.rou.xml": "0b4f9fd0a1ff99e5d9c8af77139bc7fa1c2ecd086107e6ca3481ec9ca5bf2a41",
+    "simulation/scenarios/full/heavy-803/traffic.rou.xml": "474dc7aa917ff963cdabe34cd463d91051e4c30f257cb54455f039dcaa28287b",
+    "simulation/scenarios/full/morning-801/traffic.rou.xml": "00510d2229e890563b5dc6dc98a0aa6ae49149d1717c0b28b03ddd82ad5094f6",
+    "simulation/scenarios/full/morning-802/traffic.rou.xml": "96fbc6c516439ccbed63945752777ac7b662f55fe4b62620402083ff22570c8c",
+    "simulation/scenarios/full/morning-803/traffic.rou.xml": "7090f66578df2dad4ae0bd47dfb25ed77997d6b0c413f30b9a87c89bf0350ea6",
+    "simulation/scenarios/full/evening-801/traffic.rou.xml": "bd4e65c5f781de8f4301aea7a2e7a3dcc273eea9548982aa5b26cf73543342c7",
+    "simulation/scenarios/full/evening-802/traffic.rou.xml": "8325d42f881f6262b53a9244a84d55c9079c98d36c1a770b03c0eb6d147ceefc",
+    "simulation/scenarios/full/evening-803/traffic.rou.xml": "dd72c30395ce41905d265d05d6661b409cc60a13d7d4ae9b84787428dd110455",
+    "simulation/scenarios/full/ns-801/traffic.rou.xml": "ad0526601a59471c329c2cda5353a16917395afd501021afc5967df0867a2361",
+    "simulation/scenarios/full/ns-802/traffic.rou.xml": "d87c686d8c3a876b32e200c7973a1ca0b42f7cb0fdb4dcfece08e149f98363a8",
+    "simulation/scenarios/full/ns-803/traffic.rou.xml": "f9a1814128ab1aaee8ce7c5b468d0b8001db9482b67d7c172e1eefc269b3fc13",
+    "simulation/scenarios/full/ew-801/traffic.rou.xml": "a2d57c5c15da1fa894374d03a839a85ad2033870d05b8c2c6e396e20c6f5a33a",
+    "simulation/scenarios/full/ew-802/traffic.rou.xml": "f6716bbf2c678d08a34acc0bb427a161b6c97af515375aae1e6e4cb4c33cfd2f",
+    "simulation/scenarios/full/ew-803/traffic.rou.xml": "47517fdbc32c6cd15849311f02fc000c66a007cc65ce46f2ed5cf399eeae6cd3",
+    "simulation/scenarios/full/surge-801/traffic.rou.xml": "ad73a89ef57c2cef1e47a81f03f448804558a1fab835af27c740e4dadf591ffa",
+    "simulation/scenarios/full/surge-802/traffic.rou.xml": "e49a38f87c74c90276355991cf86a84b4ddaf6851d7feae1a7bb0337818b1a87",
+    "simulation/scenarios/full/surge-803/traffic.rou.xml": "44341a3cebb37cad961f89d9d480fe159ed5adb93b5bad5e3e26e78d916a8fcd",
+    "simulation/scenarios/full/asymmetric-801/traffic.rou.xml": "226ffd99d9bda8a43d8a1c36b7d014eeedb1af51057cda15630edae0e3601bf1",
+    "simulation/scenarios/full/asymmetric-802/traffic.rou.xml": "ccd7a992e8c6d8945e851ed0ab613bdac7a41d9d3ed82d90ccfe4587875d4d82",
+    "simulation/scenarios/full/asymmetric-803/traffic.rou.xml": "0cf20c5c427c81dcdf3121b3e082e6f62d17ddaf646bbbb0dac11d73e4673330",
+    "simulation/scenarios/full/varying-801/traffic.rou.xml": "ac59abd9103e5c0b0d66726aedf3fa0778eef426bcbbef50d927989e5bdb3a6d",
+    "simulation/scenarios/full/varying-802/traffic.rou.xml": "fed9eabf8230167d92b59a03ede7b61521547bf827e9becfa11ba2cbfabd6c5f",
+    "simulation/scenarios/full/varying-803/traffic.rou.xml": "48e89006513977395be5d8b67249c2f4109698b30b526f5a305f3def60841bce"
+  }
+}
